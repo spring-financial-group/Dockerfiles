@@ -50,11 +50,35 @@ spec:
         - image: uses:jenkins-x/jx3-pipeline-catalog/tasks/git-clone/git-clone-pr.yaml@versionStream
           name: ""
           resources: {}
-        - name: next-version
+        - image: jx3mqubebuild.azurecr.io/spring-financial-group/container-tools:latest
+          name: wait-for-release
           resources: {}
           script: |
-            #!/usr/bin/env sh
-            jx-release-version > VERSION
+            #!/bin/bash
+            set -euo pipefail
+            git config --global --add safe.directory "$PWD"
+
+            # Todo: Migrate to using Tekton matrices once supported by Lighthouse (https://github.com/jenkins-x/lighthouse/pull/1736)
+            # Use the version the separate `release` job tags rather than computing our own, which races it and can
+            # bump past its tag.
+            for _ in $(seq 90); do
+              git fetch -q --force --tags origin '+refs/heads/*:refs/remotes/origin/*'
+
+              # Tags containing HEAD are its own release plus every later one, lowest version is first.
+              for tag in $(git tag -l 'v*' --contains HEAD --sort=v:refname); do
+
+                # Compare the number of commits between HEAD and the tag with those that are also not on main.
+                # Equal counts mean only bot commits sit in between, so the tag is the one we want.
+                if [ "$(git rev-list --count "HEAD..$tag")" = "$(git rev-list --count "$tag" ^HEAD ^origin/HEAD)" ]; then
+                  echo "${tag#v}" | tee VERSION
+                  exit 0
+                fi
+              done
+              echo "waiting for the release job to tag $(git rev-parse --short HEAD)"
+              sleep 10
+            done
+            echo "no release tag for $(git rev-parse --short HEAD) after 15 minutes" >&2
+            exit 1
         - name: jx-variables
           resources: {}
         - image: jx3mqubebuild.azurecr.io/gcr-io/kaniko-project/executor:v1.24.0-debug
