@@ -167,3 +167,4 @@ ignores:
 - id: CVE-2026-99748
   reason: "linux-libc-dev in create-ignores/golang-pipeline:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
+

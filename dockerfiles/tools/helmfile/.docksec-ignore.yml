@@ -179,3 +179,4 @@ ignores:
 - id: CVE-2026-97031
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31
+
