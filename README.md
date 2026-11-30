@@ -87,7 +87,7 @@ Runs on merge to `main`. Scans without the ignore file and attaches the full CVE
 
 ```mermaid
 flowchart LR
-    R1["<b>Bump version</b><br/><small>jx-release-version</small>"] --> R2["<b>Build image</b><br/><small>kaniko ... --no-push</small>"]
+    R1["<b>Wait for release tag</b><br/><small>version from the release job's v* tag</small>"] --> R2["<b>Build image</b><br/><small>kaniko ... --no-push</small>"]
     R2 --> R3["<b>Scan image</b><br/><small>docksec ... --sbom</small>"]
     R3 -->|High/Critical found| R4["<b>Alert security</b><br/><small>Slack #35;alerts-security</small>"]
     R3 --> R5["<b>Push and sign image</b><br/><small>crane push ... / cosign sign ...<br/>tags :VERSION + :latest</small>"]
