@@ -1,133 +1,265 @@
 ignores:
-- id: CVE-2013-7445
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2019-19449
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2019-19814
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2021-3847
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2021-3864
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-21803
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-21963
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-58015
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
 - id: CVE-2025-47273
+  title: "setuptools: Path Traversal Vulnerability in setuptools PackageIndex"
+  severity: HIGH
+  status: fixed
   reason: "setuptools in Python - fixed in 78.1.1"
   expires: 2026-12-31
+- id: CVE-2013-7445
+  title: "kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2019-19449
+  title: "kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_build_segment_manager in fs/f2fs/segment.c"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2019-19814
+  title: "kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2021-3847
+  title: "kernel: low-privileged user privileges escalation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2021-3864
+  title: "kernel: descendant's dumpable setting with certain SUID binaries"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-21803
+  title: "kernel: bluetooth: use-after-free vulnerability in af_bluetooth.c"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-21963
+  title: "An out-of-bounds read vulnerability in the IOMMU could allow a malicio ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-58015
+  title: "kernel: wifi: ath12k: Fix for out-of bound access error"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2025-69720
-  reason: "libncursesw6, libtinfo6, ncurses-base, ncurses-bin in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "ncurses: ncurses: Buffer overflow vulnerability may lead to arbitrary code execution."
+  severity: HIGH
+  status: affected
+  reason: "libncursesw6, libtinfo6, ncurses-base, ncurses-bin in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-0004
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-107494
-  reason: "libssl3t64, openssl, openssl-provider-legacy in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "A transient execution vulnerability in some AMD processors may allow a ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-113351
-  reason: "libexpat1, libexpat1-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "expat: expat: Denial of Service via improper memory tracking in XML_ParserReset"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1, libexpat1-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-115506
-  reason: "libexpat1, libexpat1-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "expat: expat: Denial of Service via delayed entity amplification detection"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1, libexpat1-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-117610
-  reason: "libexpat1, libexpat1-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "expat: expat: Denial of Service via NULL pointer dereference in external entity parsing"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1, libexpat1-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-118370
-  reason: "libexpat1, libexpat1-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "expat: expat: Denial of Service via integer overflow during XML attribute parsing"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1, libexpat1-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-119373
-  reason: "libsqlite3-0 in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-119374
-  reason: "libsqlite3-0 in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-119379
-  reason: "libsqlite3-0 in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "sqlite: sqlite: Arbitrary code execution via crafted session changesets"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-12064
-  reason: "curl, libcurl4t64 in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-124709
-  reason: "libssl3t64, openssl, openssl-provider-legacy in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "curl: curl: SSH host verification bypass when using schemeless URLs with SFTP/SCP"
+  severity: HIGH
+  status: affected
+  reason: "curl, libcurl4t64 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-138849
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: kernel: fastrpc: memory corruption via unsafe Audio PD memory handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-16742
-  reason: "libsystemd0, libudev1 in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
+  severity: HIGH
+  status: affected
+  reason: "libsystemd0, libudev1 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-23102
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: Linux kernel: Denial of Service due to incorrect SVE context restoration"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-24882
-  reason: "gpgv in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "GnuPG: GnuPG: Stack-based buffer overflow in tpm2daemon allows arbitrary code execution"
+  severity: HIGH
+  status: affected
+  reason: "gpgv in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-31568
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: s390/mm: Add missing secure storage access fixups for donated memory"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-46279
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: mm/alloc_tag: clear codetag for pages allocated before page_ext initialization"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-54369
-  reason: "libacl1 in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "acl: Symlink traversal privilege escalation via libacl functions"
+  severity: HIGH
+  status: affected
+  reason: "libacl1 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-72042
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: ipmi: Fix user refcount underflow in event delivery"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-76642
-  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks"
+  severity: HIGH
+  status: affected
+  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-78408
-  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority"
+  severity: HIGH
+  status: affected
+  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-78409
-  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks"
+  severity: HIGH
+  status: affected
+  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-78410
-  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection"
+  severity: HIGH
+  status: affected
+  reason: "libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-8458
-  reason: "curl, libcurl4t64 in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "curl: libcurl: Unauthorized connection reuse due to a logical error"
+  severity: HIGH
+  status: affected
+  reason: "curl, libcurl4t64 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-89675
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: nfsd: fix UAF in async copy cancel and shutdown"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-90315
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-9538
-  reason: "perl-base in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98118
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: netfs: Fix readahead synchronisation issues by loading all folios upfront"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98364
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: xfrm: hold net_device reference under RCU in bundle creation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99679
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: kernel: xfs: Denial of Service via invalid pNFS LAYOUTCOMMIT range"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99709
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: kernel: Use-after-free via integer overflow in IP fragment reassembly"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99748
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: kernel: ksmbd: Privilege escalation via retained user credentials on reconnection failure"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99812
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: kernel: Denial of Service via slab out-of-bounds write in NTFS3"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99821
-  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  title: "kernel: kernel: Denial of Service via out-of-bounds write in Ceph encrypted symlink decoding"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-107494
+  title: "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libssl3t64, openssl, openssl-provider-legacy in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-124709
+  title: "openssl: openssl: Denial of Service via memory leak in QUIC stream handling"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libssl3t64, openssl, openssl-provider-legacy in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-9538
+  title: "perl-Archive-Tar: perl-Archive-Tar: Denial of Service via crafted tar header with large entry size"
+  severity: HIGH
+  status: fix_deferred
+  reason: "perl-base in debian 13.8 - No fix reported"
   expires: 2026-12-31

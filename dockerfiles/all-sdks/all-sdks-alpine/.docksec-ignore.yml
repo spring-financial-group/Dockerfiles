@@ -1,7 +1,13 @@
 ignores:
 - id: CVE-2026-23949
+  title: "jaraco.context: jaraco.context: Path traversal via malicious tar archives"
+  severity: HIGH
+  status: fixed
   reason: "jaraco.context in Python - fixed in 6.1.0"
   expires: 2026-12-31
 - id: CVE-2026-24049
+  title: "wheel: wheel: Privilege Escalation or Arbitrary Code Execution via malicious wheel file unpacking"
+  severity: HIGH
+  status: fixed
   reason: "wheel in Python - fixed in 0.46.2"
   expires: 2026-12-31
