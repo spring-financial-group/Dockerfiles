@@ -164,6 +164,15 @@ ignores:
 - id: CVE-2026-0004
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-100016
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-100026
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-100051
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-100072
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
@@ -269,9 +278,6 @@ ignores:
 - id: CVE-2026-12064
   reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-124851
-  reason: "libzstd-dev, libzstd1 in create-ignores/android:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
 - id: CVE-2026-126080
   reason: "activesupport in Ruby - fixed in 8.1.4.1, 8.0.5.2"
   expires: 2026-12-31
@@ -280,6 +286,21 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2026-13506
   reason: "org.bouncycastle:bcprov-jdk18on in Java - fixed in 1.85"
+  expires: 2026-12-31
+- id: CVE-2026-138814
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138816
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138854
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138867
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138914
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-16742
   reason: "libsystemd0, libudev1 in create-ignores/android:local (debian 12.15) - No fix reported"
@@ -530,9 +551,6 @@ ignores:
 - id: CVE-2026-8458
   reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-85091
-  reason: "zlib1g, zlib1g-dev in create-ignores/android:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
 - id: CVE-2026-86138
   reason: "libxml2, libxml2-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
@@ -605,9 +623,6 @@ ignores:
 - id: CVE-2026-98364
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-98439
-  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
 - id: CVE-2026-98466
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
@@ -618,9 +633,6 @@ ignores:
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99109
-  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-99270
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99272
@@ -654,9 +666,6 @@ ignores:
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99357
-  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-99362
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99366
@@ -744,6 +753,33 @@ ignores:
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99785
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99812
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99858
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99889
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99895
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99896
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99902
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99915
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99935
+  reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99953
   reason: "linux-libc-dev in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
 - id: GHSA-8474-xrp6-wh69

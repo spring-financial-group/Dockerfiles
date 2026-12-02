@@ -104,6 +104,9 @@ ignores:
 - id: CVE-2026-124709
   reason: "libssl3t64, openssl, openssl-provider-legacy in create-ignores/terratest-tfsec:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-138849
+  reason: "linux-libc-dev in create-ignores/terratest-tfsec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-15308
   reason: "libpython3.13-minimal, libpython3.13-stdlib, python3.13, python3.13-minimal in create-ignores/terratest-tfsec:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
@@ -333,6 +336,12 @@ ignores:
   reason: "linux-libc-dev in create-ignores/terratest-tfsec:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99748
+  reason: "linux-libc-dev in create-ignores/terratest-tfsec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99812
+  reason: "linux-libc-dev in create-ignores/terratest-tfsec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99821
   reason: "linux-libc-dev in create-ignores/terratest-tfsec:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
 - id: GHSA-hrxh-6v49-42gf
