@@ -77,6 +77,12 @@ ignores:
   status: affected
   reason: "libcurl3t64-gnutls in debian 13.8 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-137992
+  title: "expat: expat: Denial of Service via duplicate XML attribute declarations"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1 in debian 13.8 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-16742
   title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
   severity: HIGH

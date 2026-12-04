@@ -77,6 +77,12 @@ ignores:
   status: affected
   reason: "curl, libcurl4t64 in debian 13.8 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-137992
+  title: "expat: expat: Denial of Service via duplicate XML attribute declarations"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1 in debian 13.8 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-16742
   title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
   severity: HIGH
@@ -85,6 +91,12 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2026-34980
   title: "cups: OpenPrinting CUPS: Shared PostScript queue lets anonymous Print-Job requests reach `lp` code execution over the network"
+  severity: HIGH
+  status: affected
+  reason: "libcups2t64 in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-34990
+  title: "cups: OpenPrinting CUPS: Privilege escalation via arbitrary file overwrite due to coerced authentication"
   severity: HIGH
   status: affected
   reason: "libcups2t64 in debian 13.8 - No fix reported"
@@ -202,10 +214,4 @@ ignores:
   severity: HIGH
   status: fix_deferred
   reason: "perl-base in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-36849
-  title: "[Denial of Service via large SamplesPerPixel tag]"
-  severity: HIGH
-  status: will_not_fix
-  reason: "libtiff6 in debian 13.8 - No fix reported"
   expires: 2026-12-31

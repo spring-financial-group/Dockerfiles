@@ -162,7 +162,10 @@ ignores:
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.26.10, 1.27.3"
   expires: 2026-12-31
 - id: CVE-2026-140044
-  reason: "busybox, busybox-binsh, ssl_client in create-ignores/helmfile:local (alpine 3.21.10) - fixed in 1.37.0-r15"
+  title: "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+  severity: HIGH
+  status: fixed
+  reason: "busybox, busybox-binsh, ssl_client in alpine 3.21.10 - fixed in 1.37.0-r15"
   expires: 2026-12-31
 - id: CVE-2026-25679
   title: "net/url: Incorrect parsing of IPv6 host literals in net/url"

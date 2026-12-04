@@ -1,4 +1,118 @@
 ignores:
+- id: CVE-2026-140230
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140231
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140234
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140235
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140236
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140238
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140239
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140240
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.2"
+  expires: 2026-12-31
+- id: CVE-2026-140241
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140242
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 7.5.24"
+  expires: 2026-12-31
+- id: CVE-2026-140244
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140245
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140246
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140247
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140248
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140249
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140250
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140251
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140252
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
 - id: CVE-2025-69720
   title: "ncurses: ncurses: Buffer overflow vulnerability may lead to arbitrary code execution."
   severity: HIGH
@@ -22,63 +136,6 @@ ignores:
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-140230
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140231
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140234
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140235
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140236
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140238
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140239
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140240
-  reason: "tar in Node.js - fixed in 8.0.2"
-  expires: 2026-12-31
-- id: CVE-2026-140241
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140242
-  reason: "tar in Node.js - fixed in 7.5.24"
-  expires: 2026-12-31
-- id: CVE-2026-140244
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140245
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140246
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140247
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140248
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140249
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140250
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140251
-  reason: "tar in Node.js - fixed in 8.0.0"
-  expires: 2026-12-31
-- id: CVE-2026-140252
-  reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-16742
   title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
