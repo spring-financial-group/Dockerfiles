@@ -62,7 +62,7 @@ create_ignores() {
 
   if [ ! -s "$report" ]; then
     # shellcheck disable=SC2086 # docksec_flags is deliberately word-split
-    docksec -i "$image_ref" --image-only $docksec_flags --format json --output-dir "$image_dir" || return 1
+    docksec -i "$image_ref" --image-only --no-cache $docksec_flags --format json --output-dir "$image_dir" || return 1
   fi
   if [ ! -s "$report" ]; then
     echo "Report not found: $report" >&2
