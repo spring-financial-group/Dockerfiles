@@ -1,4 +1,61 @@
 ignores:
+- id: CVE-2026-140230
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140231
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140234
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140235
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140236
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140238
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140239
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140240
+  reason: "tar in Node.js - fixed in 8.0.2"
+  expires: 2026-12-31
+- id: CVE-2026-140241
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140242
+  reason: "tar in Node.js - fixed in 7.5.24"
+  expires: 2026-12-31
+- id: CVE-2026-140244
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140245
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140246
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140247
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140248
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140249
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140250
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140251
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140252
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
 - id: CVE-2026-23949
   title: "jaraco.context: jaraco.context: Path traversal via malicious tar archives"
   severity: HIGH

@@ -113,11 +113,185 @@ ignores:
   status: affected
   reason: "curl, libcurl4t64 in debian 13.8 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-137992
+  reason: "libexpat1, libexpat1-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-138849
   title: "kernel: kernel: fastrpc: memory corruption via unsafe Audio PD memory handling"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139082
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139093
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139114
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139115
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139120
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139126
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139149
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139155
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139159
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139168
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139195
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139218
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139219
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139229
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139281
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139288
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139307
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139310
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139316
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139320
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139326
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139343
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139348
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139359
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139361
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139375
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139385
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139388
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139400
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139401
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139415
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139479
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139493
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139573
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139574
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139581
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139590
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139597
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139629
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139643
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139683
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139706
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139735
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139738
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139739
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139769
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139770
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139775
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139792
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139795
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139801
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142903
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142907
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142910
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142913
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142930
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143009
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-16742
   title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
@@ -233,6 +407,9 @@ ignores:
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-99809
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-99812
   title: "kernel: kernel: Denial of Service via slab out-of-bounds write in NTFS3"
   severity: HIGH
@@ -262,4 +439,7 @@ ignores:
   severity: HIGH
   status: fix_deferred
   reason: "perl-base in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99906
+  reason: "linux-libc-dev in create-ignores/docksec:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
