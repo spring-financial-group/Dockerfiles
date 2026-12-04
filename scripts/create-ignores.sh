@@ -56,7 +56,7 @@ create_ignores() {
   out="${image_dir}/.docksec-ignore.yml"
 
   if [ "$build" = true ]; then
-    docker build --platform "$platform" -t "$image_ref" "$image_dir" || return 1
+    docker build --pull --no-cache --platform "$platform" -t "$image_ref" "$image_dir" || return 1
     rm -f "$report"
   fi
 
