@@ -1,1 +1,10 @@
-ignores: []
+ignores:
+- id: CVE-2026-107494
+  reason: "libcrypto3, libssl3 in create-ignores/alpine3-24:local (alpine 3.24.4) - fixed in 3.5.10-r0"
+  expires: 2026-12-31
+- id: CVE-2026-124709
+  reason: "libcrypto3, libssl3 in create-ignores/alpine3-24:local (alpine 3.24.4) - fixed in 3.5.9-r2"
+  expires: 2026-12-31
+- id: CVE-2026-140044
+  reason: "busybox, busybox-binsh, ssl_client in create-ignores/alpine3-24:local (alpine 3.24.4) - fixed in 1.37.0-r32"
+  expires: 2026-12-31

@@ -38,14 +38,17 @@ ignores:
 - id: CVE-2026-124709
   reason: "libssl3t64, openssl, openssl-provider-legacy in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-137992
+  reason: "libexpat1 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-16742
   reason: "libpam-systemd, libsystemd-shared, libsystemd0, libudev1, systemd, systemd-sysv in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-34980
   reason: "libcups2t64 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-36849
-  reason: "libtiff6 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
+- id: CVE-2026-34990
+  reason: "libcups2t64 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-52490
   reason: "libtiff6 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
@@ -81,9 +84,6 @@ ignores:
   reason: "curl, libcurl4t64 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-86138
-  reason: "libxml2 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-86139
   reason: "libxml2 in create-ignores/chrome-for-testing-golang:local (debian 13.8) - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-86140
