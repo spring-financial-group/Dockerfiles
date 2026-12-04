@@ -173,18 +173,6 @@ ignores:
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-107494
-  title: "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing"
-  severity: HIGH
-  status: fix_deferred
-  reason: "libssl3t64, openssl-provider-legacy in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-124709
-  title: "openssl: openssl: Denial of Service via memory leak in QUIC stream handling"
-  severity: HIGH
-  status: fix_deferred
-  reason: "libssl3t64, openssl-provider-legacy in debian 13.8 - No fix reported"
-  expires: 2026-12-31
 - id: CVE-2026-9538
   title: "perl-Archive-Tar: perl-Archive-Tar: Denial of Service via crafted tar header with large entry size"
   severity: HIGH
