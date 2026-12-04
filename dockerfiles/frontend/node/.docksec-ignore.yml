@@ -1,19 +1,67 @@
 ignores:
-- id: CVE-2026-102276
-  reason: "brace-expansion in Node.js - fixed in 5.0.10, 3.0.7, 2.1.5, 1.1.19"
+- id: CVE-2026-107494
+  reason: "libcrypto3, libssl3 in create-ignores/node:local (alpine 3.24.4) - fixed in 3.5.10-r0"
   expires: 2026-12-31
-- id: CVE-2026-102278
-  reason: "brace-expansion in Node.js - fixed in 5.0.11, 3.0.8, 2.1.6, 1.1.20"
+- id: CVE-2026-124709
+  reason: "libcrypto3, libssl3 in create-ignores/node:local (alpine 3.24.4) - fixed in 3.5.9-r2"
   expires: 2026-12-31
-- id: CVE-2026-109383
-  reason: "undici in Node.js - fixed in 6.29.1, 7.30.1, 8.12.2"
+- id: CVE-2026-140044
+  reason: "busybox, busybox-binsh, ssl_client in create-ignores/node:local (alpine 3.24.4) - fixed in 1.37.0-r32"
   expires: 2026-12-31
-- id: CVE-2026-109869
-  reason: "undici in Node.js - fixed in 6.29.1, 7.30.1, 8.12.2"
+- id: CVE-2026-140230
+  reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
-- id: CVE-2026-19534
-  reason: "undici in Node.js - fixed in 6.28.1, 7.29.1, 8.10.2"
+- id: CVE-2026-140231
+  reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
-- id: CVE-2026-87018
-  reason: "undici in Node.js - fixed in 6.29.1, 7.30.1, 8.12.2"
+- id: CVE-2026-140234
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140235
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140236
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140238
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140239
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140240
+  reason: "tar in Node.js - fixed in 8.0.2"
+  expires: 2026-12-31
+- id: CVE-2026-140241
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140242
+  reason: "tar in Node.js - fixed in 7.5.24"
+  expires: 2026-12-31
+- id: CVE-2026-140244
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140245
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140246
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140247
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140248
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140249
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140250
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140251
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140252
+  reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
