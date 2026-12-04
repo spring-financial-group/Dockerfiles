@@ -1,922 +1,2245 @@
 ignores:
-- id: CVE-2013-7445
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2019-19449
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2019-19814
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2021-3847
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2021-3864
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2023-25193
-  reason: "libharfbuzz0b in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2023-2953
-  reason: "libldap-2.5-0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2023-39616
-  reason: "libaom3 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2023-45853
-  reason: "zlib1g, zlib1g-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2023-52355
-  reason: "libtiff-dev, libtiff6, libtiffxx6 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2023-52624
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2023-53218
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
 - id: CVE-2023-5841
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: Heap Overflow in Scanline Deep Data Parsing"
+  severity: CRITICAL
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2023-6879
-  reason: "libaom3 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-21803
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-21963
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-26836
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-26913
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-26914
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-26944
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-42118
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-42162
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-46729
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-47691
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-50217
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-50282
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-53218
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-56775
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-57900
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-12495
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-12839
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-12840
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-21985
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-23133
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-37776
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-37777
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-38369
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-38585
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-40333
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-40354
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-64181
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2025-69720
-  reason: "libncurses-dev, libncurses5-dev, libncurses6, libncursesw5-dev, libncursesw6, libtinfo6, ncurses-base, ncurses-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "aom: heap-buffer-overflow on frame size change"
+  severity: CRITICAL
+  status: affected
+  reason: "libaom3 in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2025-7458
-  reason: "libsqlite3-0, libsqlite3-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-0004
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-100026
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-100051
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-100072
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-101679
-  reason: "libmariadb-dev, libmariadb-dev-compat, libmariadb3, mariadb-common in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-101775
-  reason: "libmariadb-dev, libmariadb-dev-compat, libmariadb3, mariadb-common in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-101796
-  reason: "libmariadb-dev, libmariadb-dev-compat, libmariadb3, mariadb-common in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-105437
-  reason: "git, git-man in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-106553
-  reason: "openssh-client in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-106555
-  reason: "openssh-client in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-106583
-  reason: "openssh-client in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-107364
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-109089
-  reason: "libxi6 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-109090
-  reason: "libxi6 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-111760
-  reason: "git, git-man in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112315
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112316
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112317
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112318
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112319
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112320
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112321
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112322
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-112323
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-113351
-  reason: "libexpat1, libexpat1-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-114466
-  reason: "git, git-man in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-115506
-  reason: "libexpat1, libexpat1-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-117610
-  reason: "libexpat1, libexpat1-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-11822
-  reason: "libsqlite3-0, libsqlite3-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-11824
-  reason: "libsqlite3-0, libsqlite3-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-118370
-  reason: "libexpat1, libexpat1-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-118380
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-119079
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-119373
-  reason: "libsqlite3-0, libsqlite3-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-119374
-  reason: "libsqlite3-0, libsqlite3-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-119379
-  reason: "libsqlite3-0, libsqlite3-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-12064
-  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-12912
-  reason: "libtiff-dev, libtiff6, libtiffxx6 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-137992
-  reason: "libexpat1, libexpat1-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-138814
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-138816
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-138854
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-138867
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-138914
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139027
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139042
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139077
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139093
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139114
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139115
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139120
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139126
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139149
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139155
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139159
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139195
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139218
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139219
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139229
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "sqlite: SQLite integer overflow"
+  severity: CRITICAL
+  status: affected
+  reason: "libsqlite3-0, libsqlite3-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-139281
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Firewall bypass via IPv6 fragment header offset truncation"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139288
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-143060
+  title: "kernel: kernel: ksmbd: Unauthorized file access via improper access control evaluation"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139310
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-143150
+  title: "kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139316
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-42216
+  title: "OpenEXR: OpenEXR: Information disclosure and denial of service via malformed EXR files"
+  severity: CRITICAL
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139320
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-42217
+  title: "OpenEXR: OpenEXR: Information disclosure via malformed EXR image file processing"
+  severity: CRITICAL
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139326
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-58016
+  title: "glib: integer underflow in gio/gdbusintrospection.c via \"g_dbus_node_info_new_for_xml\""
+  severity: CRITICAL
+  status: fix_deferred
+  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139348
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-60002
+  title: "openssh: OpenSSH: Use-after-free vulnerability during host key re-exchange on the client side"
+  severity: CRITICAL
+  status: fix_deferred
+  reason: "openssh-client in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139359
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-6653
+  title: "libxml2: mingw-libxml2: libxml2: Denial of Service via crafted XML input due to use-after-free"
+  severity: CRITICAL
+  status: fix_deferred
+  reason: "libxml2, libxml2-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-139361
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139375
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139385
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139388
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139401
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139415
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139479
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139493
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139573
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139574
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139581
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139590
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139597
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139643
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139683
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139706
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139735
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139739
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139770
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139775
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139792
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139795
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139801
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2023-45853
+  title: "zlib: integer overflow and resultant heap-based buffer overflow in zipOpenNewFileInZip4_6"
+  severity: CRITICAL
+  status: will_not_fix
+  reason: "zlib1g, zlib1g-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-140230
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140231
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140234
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140235
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140236
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140238
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140239
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140240
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.2"
   expires: 2026-12-31
 - id: CVE-2026-140241
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140242
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 7.5.24"
   expires: 2026-12-31
 - id: CVE-2026-140244
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140245
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140246
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140247
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140248
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140249
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140250
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140251
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140252
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
+- id: CVE-2019-19814
+  title: "kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2021-3847
+  title: "kernel: low-privileged user privileges escalation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2021-3864
+  title: "kernel: descendant's dumpable setting with certain SUID binaries"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2023-25193
+  title: "harfbuzz: allows attackers to trigger O(n^2) growth via consecutive marks"
+  severity: HIGH
+  status: affected
+  reason: "libharfbuzz0b in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2023-2953
+  title: "openldap: null pointer dereference in  ber_memalloc_x  function"
+  severity: HIGH
+  status: affected
+  reason: "libldap-2.5-0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2023-52624
+  title: "kernel: drm/amd/display: Wake DMCUB before executing GPINT commands"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2023-53218
+  title: "kernel: rxrpc: Make it so that a waiting process can be aborted"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-21803
+  title: "kernel: bluetooth: use-after-free vulnerability in af_bluetooth.c"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-21963
+  title: "An out-of-bounds read vulnerability in the IOMMU could allow a malicio ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-26836
+  title: "kernel: platform/x86: think-lmi: Fix password opcode ordering for workstations"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-26913
+  title: "kernel: drm/amd/display: Fix dcn35 8k30 Underflow/Corruption Issue"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-26914
+  title: "kernel: drm/amd/display: fix incorrect mpc_combine array size"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-26944
+  title: "kernel: btrfs: zoned: fix use-after-free in do_zone_finish()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-42118
+  title: "kernel: drm/amd/display: Do not return negative stream id for array"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-42162
+  title: "kernel: gve: Account for stopped queues when reading NIC stats"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-46729
+  title: "kernel: drm/amd/display: Fix incorrect size calculation for loop"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-47691
+  title: "kernel: f2fs: fix to avoid use-after-free in f2fs_stop_gc_thread()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-50217
+  title: "kernel: btrfs: fix use-after-free of block device file in __btrfs_free_extra_devids()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-50282
+  title: "kernel: drm/amdgpu: add missing size check in amdgpu_debugfs_gprwave_read()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-53218
+  title: "kernel: f2fs: fix race in concurrent f2fs_stop_gc_thread"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-56775
+  title: "kernel: drm/amd/display: Fix handling of plane refcount"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2024-57900
+  title: "kernel: ila: serialize calls to nf_register_net_hooks()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-21985
+  title: "kernel: drm/amd/display: Fix out-of-bound accesses"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-23133
+  title: "kernel: wifi: ath11k: update channel list in reg notifier instead reg worker"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-37776
+  title: "kernel: ksmbd: fix use-after-free in smb_break_all_levII_oplock()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-37777
+  title: "kernel: ksmbd: fix use-after-free in __smb2_lease_break_noti()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-38369
+  title: "kernel: dmaengine: idxd: Check availability of workqueue allocated by idxd wq driver before using"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-38585
+  title: "kernel: staging: media: atomisp: Fix stack buffer overflow in gmin_get_var_int()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-40333
+  title: "kernel: f2fs: fix infinite loop in __insert_extent_tree()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-40354
+  title: "kernel: Linux kernel: Privilege escalation in AMD display driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-64181
+  title: "openexr: Use of Uninitialized Memory inside generic_unpack"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-69720
+  title: "ncurses: ncurses: Buffer overflow vulnerability may lead to arbitrary code execution."
+  severity: HIGH
+  status: affected
+  reason: "libncurses-dev, libncurses5-dev, libncurses6, libncursesw5-dev, libncursesw6, libtinfo6, ncurses-base, ncurses-bin in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-0004
+  title: "A transient execution vulnerability in some AMD processors may allow a ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-100026
+  title: "kernel: kernel: Denial of Service via stack buffer overflow in Netfilter"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-100051
+  title: "kernel: kernel: Denial of service via out-of-bounds read in RDS handshake processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-100072
+  title: "kernel: ACPI: platform: Use acpi_bus_get_primary_device()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-101679
+  title: "mysql: mysql: Denial of Service via multiple protocols"
+  severity: HIGH
+  status: affected
+  reason: "libmariadb-dev, libmariadb-dev-compat, libmariadb3, mariadb-common in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-101775
+  title: "mysql: mysql: unauthorized data modification via replication component"
+  severity: HIGH
+  status: affected
+  reason: "libmariadb-dev, libmariadb-dev-compat, libmariadb3, mariadb-common in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-101796
+  title: "mysql: mysql: Complete server takeover via replication component"
+  severity: HIGH
+  status: affected
+  reason: "libmariadb-dev, libmariadb-dev-compat, libmariadb3, mariadb-common in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-105437
+  title: "git: git: Heap corruption via integer overflow in merge size calculations"
+  severity: HIGH
+  status: affected
+  reason: "git, git-man in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-107364
+  title: "krb5: Unauthenticated KDC DoS based on ASN.1 decoder read overrun"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-109089
+  title: "libXi: libXi: Arbitrary code execution via DEVICE_RESOLUTION heap-based buffer overflow"
+  severity: HIGH
+  status: affected
+  reason: "libxi6 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-109090
+  title: "libXi: libXi: Arbitrary code execution via oversized DEVICE_ENABLE reply"
+  severity: HIGH
+  status: affected
+  reason: "libxi6 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-111760
+  title: "git: Git: Arbitrary code execution via unsafe submodule metadata during recursive clones"
+  severity: HIGH
+  status: affected
+  reason: "git, git-man in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112315
+  title: "krb5: MIT krb5 kadmind unauthenticated memory leak DoS in RPCSEC_GSS buffer decode failure"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112316
+  title: "krb5: MIT krb5 kadmind authenticated memory leak DoS in xdr_krb5_tl_data() decode failure"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112317
+  title: "krb5: MIT krb5 KDC unauthenticated memory leak DoS in KDB keytab key decryption error path"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112318
+  title: "krb5: MIT krb5 kadmind authenticated DoS exploiting dereference of null policy name pointers"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112319
+  title: "krb5: MIT krb5 kadmind authenticated memory exhaustion DoS via unbounded RPC XDR allocation"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112320
+  title: "krb5: MIT krb5 kadmind unauthenticated memory leak DoS via GSS-RPC auth flavor switching"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112321
+  title: "krb5: MIT krb5 kadmind unauthenticated memory leak DoS via AUTH_GSSAPI_INIT error paths"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112322
+  title: "krb5: MIT krb5 kadmind unauthenticated CPU DoS via AUTH_GSSAPI client states cleanup"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-112323
+  title: "krb5: MIT krb5 kadmind unauthenticated memory exhaustion via failed AUTH_GSSAPI_INIT requests"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-114466
+  title: "git: git: Arbitrary file system access via fast-import features"
+  severity: HIGH
+  status: affected
+  reason: "git, git-man in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-117610
+  title: "expat: expat: Denial of Service via NULL pointer dereference in external entity parsing"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1, libexpat1-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-118370
+  title: "expat: expat: Denial of Service via integer overflow during XML attribute parsing"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1, libexpat1-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-118380
+  title: "krb5: kadmind: request alteration and protected information disclosure"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-119079
+  title: "krb5: MIT krb5 KDC unauthenticated CPU DoS via quadratic ASN.1 SEQUENCE OF decoding"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-119373
+  title: "sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0, libsqlite3-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-119374
+  title: "sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0, libsqlite3-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-119379
+  title: "sqlite: sqlite: Arbitrary code execution via crafted session changesets"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0, libsqlite3-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-12912
+  title: "libtiff: libtiff: Heap-based buffer overflow via crafted PixarLog-compressed TIFF image"
+  severity: HIGH
+  status: affected
+  reason: "libtiff-dev, libtiff6, libtiffxx6 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-137992
+  title: "expat: expat: Denial of Service via duplicate XML attribute declarations"
+  severity: HIGH
+  status: affected
+  reason: "libexpat1, libexpat1-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138814
+  title: "kernel: kernel: mutual authentication bypass in NVMe via unverified controller response"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138816
+  title: "kernel: kernel: Memory corruption in nvme-rdma via improper remote key invalidation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138854
+  title: "kernel: kernel: Denial of Service via scatterlist length overflow in IOMMU DMA"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138867
+  title: "kernel: kernel: Unauthorized memory access via improper page boundary validation in generic_access_phys()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-138914
+  title: "kernel: kernel: Memory corruption via out-of-bounds write in Meson video decoder"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139027
+  title: "kernel: kernel: vivid: out-of-bounds write via odd frame height in vertically subsampled formats"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139042
+  title: "kernel: kernel: vicodec: Denial of Service via out-of-bounds write on crafted frame dimensions"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139077
+  title: "kernel: kernel: Unauthorized memory access via zero-size notifier allocation in Nouveau driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139093
+  title: "kernel: kernel: Denial of Service via improper packet buffer handling in Open vSwitch"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139114
+  title: "kernel: kernel: Denial of Service in RNBD server via deadlock during device open requests"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139115
+  title: "kernel: kernel: Denial of service via double free in RNBD server"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139120
+  title: "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139126
+  title: "kernel: kernel: Denial of Service via out-of-bounds read in blk-mq polling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139149
+  title: "kernel: kernel: Denial of Service via improper error handling in NVMe target queue installation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139155
+  title: "kernel: kernel: Denial of Service via improper authentication message handling in NVMe target"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139159
+  title: "kernel: kernel: Denial of service via double-free in NVMe target subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139195
+  title: "kernel: kernel: libceph: Denial of Service via invalid sequence number in connection reply"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139218
+  title: "kernel: kernel: Denial of Service via use-after-free during TIPC node release"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139219
+  title: "kernel: kernel: Privilege escalation via network packet buffer reference count overflow"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139229
+  title: "kernel: kernel: ksmbd: Information disclosure via unvalidated RPC pipe handle ownership"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139288
+  title: "kernel: kernel: Denial of Service via uninitialized pointer dereference in RXE driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139310
+  title: "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139316
+  title: "kernel: kernel: Denial of Service via unvalidated IPv6 routing header in BPF"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139320
+  title: "kernel: kernel: Out-of-bounds memory access via improper BPF jump mask verification on 32-bit systems"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139326
+  title: "kernel: kernel: Denial of service via improper memory handling in eBPF XDP egress programs"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139348
+  title: "kernel: kernel: Privilege escalation via use-after-free in SMC subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139359
+  title: "kernel: kernel: privilege escalation via RDMA queue pair use-after-free"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139361
+  title: "kernel: kernel: Privilege escalation via use-after-free in ALSA audio subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139375
+  title: "kernel: kernel: Denial of Service via use-after-free in Bluetooth 6LoWPAN"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139385
+  title: "kernel: kernel: Denial of Service via heap buffer overflow in IPVS sync message handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139388
+  title: "kernel: kernel: Use-after-free via improper error cleanup in ALSA jack controls"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139401
+  title: "kernel: kernel: Denial of Service via undersized NVMe target authentication payload"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139415
+  title: "kernel: kernel: information disclosure via missing read permission checks in SoftiWARP driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139479
+  title: "kernel: kernel: Use-after-free in ALSA HDA driver via audio jack table reallocation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139493
+  title: "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139573
+  title: "kernel: kernel: Denial of Service via improper message ID validation in RDMA client"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139574
+  title: "kernel: kernel: Denial of Service via unexpected response opcode in RDMA client"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139581
+  title: "kernel: kernel: Denial of Service via invalid queue depth in RDMA transport client"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139590
+  title: "kernel: kernel: Denial of service via race condition during connection teardown in IB/isert"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139597
+  title: "kernel: kernel: Shared memory corruption via improper page pinning in VMware Paravirtual RDMA driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139643
+  title: "kernel: kernel: mlx5: use-after-free via premature destruction of steering anchor resources"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139683
+  title: "kernel: kernel: Memory corruption via crafted v0.90 RAID superblock"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139706
+  title: "kernel: kernel: Denial of Service via integer underflow in rsassa_pkcs1_sign"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139735
+  title: "kernel: kernel: mpi3mr: privilege escalation via BSG passthrough buffer overflow"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139739
+  title: "kernel: kernel: ath11k: Denial of Service via race condition during receive queue cleanup"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139770
+  title: "kernel: kernel: Denial of Service via invalid lock modes in DLM recovery"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139775
+  title: "kernel: kernel: microblaze: privilege escalation via improper ptrace register modification"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139792
+  title: "kernel: kernel: ALSA: privilege escalation via O_APPEND on OSS streams"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139795
+  title: "kernel: kernel: mana: Denial of Service via unhandled throttled event notifications"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139801
+  title: "kernel: kernel: Denial of service via missing state validation in KVM nested SVM"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-140370
-  reason: "imagemagick, imagemagick-6-common, imagemagick-6.q16, libmagickcore-6-arch-config, libmagickcore-6-headers, libmagickcore-6.q16-6, libmagickcore-6.q16-6-extra, libmagickcore-6.q16-dev, libmagickcore-dev, libmagickwand-6-headers, libmagickwand-6.q16-6, libmagickwand-6.q16-dev, libmagickwand-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "ImageMagick before 6.9.13-61 and 7.x before 7.1.2-36 contains a heap-b ..."
+  severity: HIGH
+  status: affected
+  reason: "imagemagick, imagemagick-6-common, imagemagick-6.q16, libmagickcore-6-arch-config, libmagickcore-6-headers, libmagickcore-6.q16-6, libmagickcore-6.q16-6-extra, libmagickcore-6.q16-dev, libmagickcore-dev, libmagickwand-6-headers, libmagickwand-6.q16-6, libmagickwand-6.q16-dev, libmagickwand-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-140372
+  title: "ImageMagick before 7.1.2-36 contains a heap buffer over-read vulnerabi ..."
+  severity: HIGH
+  status: affected
+  reason: "imagemagick, imagemagick-6-common, imagemagick-6.q16, libmagickcore-6-arch-config, libmagickcore-6-headers, libmagickcore-6.q16-6, libmagickcore-6.q16-6-extra, libmagickcore-6.q16-dev, libmagickcore-dev, libmagickwand-6-headers, libmagickwand-6.q16-6, libmagickwand-6.q16-dev, libmagickwand-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-140373
+  title: "ImageMagick before 7.1.2-36 and 6.x before 6.9.13-61 contains a heap b ..."
+  severity: HIGH
+  status: affected
+  reason: "imagemagick, imagemagick-6-common, imagemagick-6.q16, libmagickcore-6-arch-config, libmagickcore-6-headers, libmagickcore-6.q16-6, libmagickcore-6.q16-6-extra, libmagickcore-6.q16-dev, libmagickcore-dev, libmagickwand-6-headers, libmagickwand-6.q16-6, libmagickwand-6.q16-dev, libmagickwand-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-140374
-  reason: "imagemagick, imagemagick-6-common, imagemagick-6.q16, libmagickcore-6-arch-config, libmagickcore-6-headers, libmagickcore-6.q16-6, libmagickcore-6.q16-6-extra, libmagickcore-6.q16-dev, libmagickcore-dev, libmagickwand-6-headers, libmagickwand-6.q16-6, libmagickwand-6.q16-dev, libmagickwand-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "ImageMagick before 6.9.13-61 and 7.x before 7.1.2-36 contains an uncon ..."
+  severity: HIGH
+  status: affected
+  reason: "imagemagick, imagemagick-6-common, imagemagick-6.q16, libmagickcore-6-arch-config, libmagickcore-6-headers, libmagickcore-6.q16-6, libmagickcore-6.q16-6-extra, libmagickcore-6.q16-dev, libmagickcore-dev, libmagickwand-6-headers, libmagickwand-6.q16-6, libmagickwand-6.q16-dev, libmagickwand-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-140378
+  title: "ImageMagick before 7.1.2-36 contains an uninitialized pointer derefere ..."
+  severity: HIGH
+  status: affected
+  reason: "imagemagick, imagemagick-6-common, imagemagick-6.q16, libmagickcore-6-arch-config, libmagickcore-6-headers, libmagickcore-6.q16-6, libmagickcore-6.q16-6-extra, libmagickcore-6.q16-dev, libmagickcore-dev, libmagickwand-6-headers, libmagickwand-6.q16-6, libmagickwand-6.q16-dev, libmagickwand-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-142836
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: cs46xx audio driver: Memory corruption via incorrect DSP bounds check"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-142850
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: out-of-bounds memory write via integer underflow in crypto decompressor"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-142864
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via improper token migration in MPTCP"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-142881
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Out-of-bounds write via 9p sysfs caches handler"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-142907
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via Bluetooth L2CAP use-after-free"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-142910
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Use-after-free flaw via concurrent ALSA PCM buffer synchronization"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-142913
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via use-after-free in ALSA PCM subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142964
+  title: "kernel: kernel: Use-after-free in io_edgeport USB serial driver on device disconnect"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142967
+  title: "kernel: kernel: Denial of Service via race condition in USB serial driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142986
+  title: "kernel: kernel: Use-after-free memory corruption via race condition in USB gadget MIDI driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-143009
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Out-of-bounds write via race condition in virtual console driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-16742
-  reason: "libnss-systemd, libpam-systemd, libsystemd-shared, libsystemd0, libudev1, systemd, systemd-sysv, systemd-timesyncd in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+- id: CVE-2026-143020
+  title: "kernel: kernel: Data corruption via unaligned Device Mapper snapshot discard requests"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143050
+  title: "kernel: kernel: unauthorized file access via OverlayFS lower layer ID mapping mismatch"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143069
+  title: "kernel: kernel: Use-after-free in mac80211 via MLO link setup rollback"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143070
+  title: "kernel: kernel: Validation bypass in cfg80211 via integer overflow in Wi-Fi mesh frames"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143082
+  title: "kernel: kernel: Denial of Service via improper handling of SCTP stream fragments"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143113
+  title: "kernel: kernel: Out-of-bounds write via malformed RSA CRT key parameters in CAAM driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143135
+  title: "kernel: kernel: netfilter: Denial of Service via improper duplication guard handling during NFQUEUE reinjection"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143136
+  title: "kernel: kernel: Denial of Service via use-after-free in Generic Receive Offload"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143137
+  title: "kernel: kernel: Denial of service or memory corruption via GRO remote checksum offload"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143140
+  title: "kernel: kernel: hv_netvsc: Denial of Service via malformed packet metadata"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143147
+  title: "kernel: kernel: Memory corruption via IPv4 packet fragment accounting flaw"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143148
+  title: "kernel: kernel: Out-of-bounds memory access via crafted MPTCP Data ACK"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143149
+  title: "kernel: kernel: Denial of Service via unvalidated packet routing state in SRv6 Netfilter processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143152
+  title: "kernel: kernel: Denial of Service via use-after-free in TCP segment processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143153
+  title: "kernel: kernel: Denial of service via race condition in TCP SYN handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143156
+  title: "kernel: kernel: Denial of Service via race condition in RDMA disconnect handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143159
+  title: "kernel: kernel: Denial of Service (DoS) via improper link group cleanup during SMC handshake abort"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143160
+  title: "kernel: kernel: Denial of service via race condition in SMC socket diagnostics"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143161
+  title: "kernel: kernel: Use-after-free in RDS atomic operations via improper page unpinning"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143164
+  title: "kernel: kernel: Information disclosure via improper frame validation in MACsec"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143165
+  title: "kernel: kernel: Denial of Service via out-of-bounds read in packet metadata comparison"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143188
+  title: "kernel: kernel: Denial of Service via continuous stream of empty TLS records"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143191
+  title: "kernel: kernel: Denial of Service via queue length underflow during TCP connection migration"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143201
+  title: "kernel: kernel: memory corruption via packet misparsing in Generic Receive Offload (GRO)"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143202
+  title: "kernel: kernel: Denial of service via UDP cross-family route caching flaw"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143203
+  title: "kernel: kernel: Denial of service or arbitrary code execution via TCP socket use-after-free"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143205
+  title: "kernel: kernel: Denial of Service via improper packet aggregation in GUE handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143210
+  title: "kernel: kernel: Use-after-free via improper socket memory accounting on zero-copy send errors"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143211
+  title: "kernel: kernel: Information disclosure via unencrypted memory page reuse in KVM PTP driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143217
+  title: "kernel: kernel: Memory corruption in IPVLAN driver via shared packet header modification"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143219
+  title: "kernel: kernel: Denial of Service via use-after-free in socket destination handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143234
+  title: "kernel: kernel: Denial of service via use-after-free in packet buffer handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143253
+  title: "kernel: kernel: memory corruption via improper IPv6 destination header processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143254
+  title: "kernel: kernel: Denial of Service via socket memory leak in CALIPSO"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143256
+  title: "kernel: kernel: Denial of service via race condition in mlx5e IPoIB driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143262
+  title: "kernel: kernel: Denial of service via use-after-free in IPv6 TCP socket migration"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143265
+  title: "kernel: kernel: netfilter: Denial of Service via out-of-bounds read in SIP parser"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143270
+  title: "kernel: kernel: Denial of service via use-after-free during network bridge port deletion"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143272
+  title: "kernel: kernel: Denial of Service via race condition in IPv6 multicast routing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143273
+  title: "kernel: kernel: Denial of Service via race condition in Realtek 8139cp network driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143276
+  title: "kernel: kernel: Denial of service via use-after-free in IPv6 TCP socket handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143284
+  title: "kernel: kernel: Denial of Service via unbounded connection processing in nvmet-tcp"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143285
+  title: "kernel: kernel: Denial of Service via deadlock in NVMe-RDMA connection handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143286
+  title: "kernel: kernel: Authentication bypass in NVMe target via host key update failure"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143292
+  title: "kernel: kernel: Denial of Service via use-after-free in TCP socket cleanup"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143295
+  title: "kernel: kernel: Unauthorized disk access via malformed GPT partition entries"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143330
+  title: "kernel: kernel: Denial of service via use-after-free in vhost-vDPA subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143332
+  title: "kernel: kernel: Denial of Service via double free in vDPA netlink interface"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143335
+  title: "kernel: kernel: memory corruption via stale DMA mapping invalidation in vDPA"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143336
+  title: "kernel: kernel: Denial of service via race condition in vDPA simulator"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143345
+  title: "kernel: kernel: Denial of Service in stmmac network driver via improper split frame handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143347
+  title: "kernel: kernel: Denial of Service via improper TCP socket memory accounting"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143348
+  title: "kernel: kernel: Use-after-free in IPv6 routing table handling leads to denial of service or privilege escalation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143351
+  title: "kernel: kernel: Memory corruption via out-of-bounds access in eBPF socket buffer helpers"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143356
+  title: "kernel: kernel: Denial of service via improper MAC header handling in BPF"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143357
+  title: "kernel: kernel: denial of service via improper SRH processing in BPF helpers"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143361
+  title: "kernel: kernel: Information disclosure via eBPF network packet offset calculation error"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143382
+  title: "kernel: kernel: Out-of-bounds write via improper IPv4 header validation in SRv6"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143385
+  title: "kernel: kernel: Denial of service via improper handling of non-regular files in 9P file system"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-27622
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "openexr: OpenEXR: Arbitrary code execution via integer overflow in EXR file processing"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-31493
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: RDMA/efa: Fix use of completion ctx after free"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-31527
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-31568
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: driver core: platform: use generic driver_override infrastructure"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-31729
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: usb: typec: ucsi: validate connector number in ucsi_notify_common()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-34379
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Denial of Service due to misaligned memory write during EXR file decoding"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-34543
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Information disclosure via malicious EXR file"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-34544
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Memory corruption and Denial of Service via crafted EXR file processing"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-34545
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Remote code execution via crafted EXR files"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-34588
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Arbitrary code execution and information disclosure via crafted EXR file"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-34990
-  reason: "libcups2 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "cups: OpenPrinting CUPS: Privilege escalation via arbitrary file overwrite due to coerced authentication"
+  severity: HIGH
+  status: affected
+  reason: "libcups2 in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-40244
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Arbitrary code execution via integer overflow in EXR image processing"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-40250
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Integer overflow leads to memory corruption and denial of service"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-41142
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-41992
-  reason: "gzip in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-42216
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-42217
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Arbitrary code execution via integer overflow in image resizing"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-46054
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: selinux: fix overlayfs mmap() and mprotect() access checks"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-46068
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: crypto: nx - fix bounce buffer leaks in nx842_crypto_{alloc,free}_ctx"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-46130
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-46219
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-46293
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: dm-verity-fec: fix reading parity bytes split across blocks (take 3)"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-52490
-  reason: "libtiff-dev, libtiff6, libtiffxx6 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "libtiff: libtiff: Arbitrary code execution via process_command_opts() function"
+  severity: HIGH
+  status: affected
+  reason: "libtiff-dev, libtiff6, libtiffxx6 in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53091
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: net: pull headers in qdisc_pkt_len_segs_init()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53115
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: bus: fsl-mc: use generic driver_override infrastructure"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53117
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: s390/cio: use generic driver_override infrastructure"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53118
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: vdpa: use generic driver_override infrastructure"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53120
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: PCI: use generic driver_override infrastructure"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53143
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: drm/amdkfd: Fix buffer overflow in SDMA queue checkpoint/restore on GFX11"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53156
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: nvmem: core: fix use-after-free bugs in error paths"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53179
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: staging: rtl8723bs: fix buffer over-read in rtw_update_protection"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53613
-  reason: "bsdutils, libblkid-dev, libblkid1, libfdisk1, libmount-dev, libmount1, libsmartcols1, libuuid1, mount, util-linux, util-linux-extra, uuid-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-53615
-  reason: "bsdutils, libblkid-dev, libblkid1, libfdisk1, libmount-dev, libmount1, libsmartcols1, libuuid1, mount, util-linux, util-linux-extra, uuid-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-54369
-  reason: "libacl1 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58010
-  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58011
-  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58012
-  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58013
-  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58014
-  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58015
-  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58016
-  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58471
-  reason: "wget in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-58472
-  reason: "wget in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "util-linux: TOCTOU in the mount program via ancestor directory swap on target path"
+  severity: HIGH
+  status: affected
+  reason: "bsdutils, libblkid-dev, libblkid1, libfdisk1, libmount-dev, libmount1, libsmartcols1, libuuid1, mount, util-linux, util-linux-extra, uuid-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-59184
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Out-of-bounds write vulnerability via crafted EXR files"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-59186
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Heap out-of-bounds write via crafted tiled EXR file"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-59187
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Denial of Service due to heap out-of-bounds write in exrmetrics."
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-59189
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Information disclosure and denial of service due to out-of-bounds read"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-59981
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Information disclosure and denial of service via out-of-bounds read"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-59982
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-59999
-  reason: "openssh-client in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-60000
-  reason: "openssh-client in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-60002
-  reason: "openssh-client in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Denial of Service or Information Disclosure via crafted EXR image file"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-6276
-  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "curl: libcurl: Information disclosure due to cookie leak when reusing connections with custom Host headers"
+  severity: HIGH
+  status: affected
+  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-64001
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: ALSA: pcm: oss: Fix setup list UAF on proc write error"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-64026
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-6653
-  reason: "libxml2, libxml2-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: rxrpc: Fix DATA decrypt vs splice() by copying data to buffer in recvmsg"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-68470
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: wifi: mac80211: validate extension-frame layout before RX"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-68515
-  reason: "libopenexr-3-1-30, libopenexr-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "OpenEXR: OpenEXR: Heap out-of-bounds write in exrmultiview via crafted EXR files"
+  severity: HIGH
+  status: affected
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-71199
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "krb5: Alteration of authentication indicators in CAMMAC container"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-71200
-  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "krb5: Unauthenticated KDC NULL pointer dereference KDC DoS via crafted PKINIT pre-auth request"
+  severity: HIGH
+  status: affected
+  reason: "krb5-multidev, libgssapi-krb5-2, libgssrpc4, libk5crypto3, libkadm5clnt-mit12, libkadm5srv-mit12, libkdb5-10, libkrb5-3, libkrb5-dev, libkrb5support0 in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-72042
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: ipmi: Fix user refcount underflow in event delivery"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-7210
-  reason: "libpython3.11-minimal, libpython3.11-stdlib, python3.11, python3.11-minimal in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "python: Python/Expat: Denial of Service via crafted XML document"
+  severity: HIGH
+  status: affected
+  reason: "libpython3.11-minimal, libpython3.11-stdlib, python3.11, python3.11-minimal in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-74752
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-74860
-  reason: "libxml2, libxml2-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-8286
-  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-8458
-  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-86138
-  reason: "libxml2, libxml2-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-86140
-  reason: "libxml2, libxml2-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-86142
-  reason: "libxml2, libxml2-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-86143
-  reason: "libxml2, libxml2-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-86144
-  reason: "libxml2, libxml2-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-88806
-  reason: "libx11-6, libx11-data, libx11-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-88807
-  reason: "libxrender-dev, libxrender1 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-8927
-  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: sctp: validate cookie AUTH state before use"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-89675
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: nfsd: fix UAF in async copy cancel and shutdown"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-89708
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: nfsd: RCU-protect cl_cb_session to fix use-after-free on session teardown"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-90036
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: NFSD: Prevent client use-after-free during blocked-lock reaping"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-90227
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: nvme/ioctl: check SUBMIT_IO with nvme_cmd_allowed()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-90315
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-94286
-  reason: "libxtst6 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-9538
-  reason: "libperl5.36, perl, perl-base, perl-modules-5.36 in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98103
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: igmp: convert struct ip_sf_list to RCU"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98107
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: Bluetooth: L2CAP: fix out-of-bounds write in l2cap_ecred_connect"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98111
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: Bluetooth: btintel: validate version TLV value lengths"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98222
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: KEYS: encrypted: fix integer overflow of datablob_len"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98364
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: xfrm: hold net_device reference under RCU in bundle creation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98466
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: KVM: arm64: Transfer the hyp stack pages out of the host stage-2"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98715
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: KVM: SVM: Preserve TLB control (i.e. pending TLB flush) on failed VMRUN"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-98853
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: net: gso: limit recursive IP-in-IP segmentation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99109
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: smb: client: reject SetEA requests that do not fit the request buffer"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99272
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: out-of-bounds read in SMB client via crafted read response"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99281
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Unauthorized network device access via missing permission checks on ownerless TUN/TAP devices"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99284
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: privilege escalation via missing shared fragment flag in skb_zerocopy"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99302
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via truncated RDMA connection requests"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99304
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via integer overflow in Ceph snap trace bounds check"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99310
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via use-after-free in nfsd"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99312
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: KVM: SVM: use-after-free of nested page table pointer on AMD INIT reset"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99324
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Information disclosure via out-of-bounds read during ksmbd compound response padding"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99346
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Information disclosure via improper ASID allocation in KVM SVM"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99355
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via oversized SUNRPC GSS proxy token"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99357
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: sunrpc: Authentication bypass via integer underflow in deferred RPC handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99366
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via concurrent session slot replays in nfsd"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99387
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Information disclosure via out-of-bounds read in SMB client"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99388
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: out-of-bounds memory write in SMB Direct via buffer length underflow"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99389
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: ksmbd: Denial of Service via out-of-bounds write during directory name conversion"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99419
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Unauthorized file replacement in OverlayFS via copy-up of removed files"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99424
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Use-after-free in OverlayFS during directory copy-up"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99441
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via use-after-free in NVMe target authentication"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99454
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: rtl8723bs: memory corruption via crafted protected Wi-Fi frames"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99460
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via use-after-free during MPTCP request socket cloning"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99471
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Use-after-free in KVM PowerPC Book3S HV via virtual-mode HPT hypercalls"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99491
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of service via use-after-free in Wacom HID driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99531
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: ksmbd: privilege escalation via session ID mismatch in encrypted SMB requests"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99565
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: ksmbd out-of-bounds read via pipelined negotiation requests"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99567
+  title: "kernel: kernel: Denial of Service via invalid shortcut chaining in associative array"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99568
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: out-of-bounds memory write in iommufd via missing bounds check in IOVA bitmap"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99583
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via use-after-free in SCTP socket migration"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99590
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Ceph: out-of-bounds write via oversized inline data"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99591
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: hypervisor memory corruption via AMD IOMMU device table out-of-bounds read"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99603
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via use-after-free in MPTCP endpoint listeners"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99634
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Use-after-free in MPTCP via TCP Fast Open on MP_JOIN subflows"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99659
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Memory corruption via integer truncation during TLB range flushing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99661
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Memory corruption via integer overflow in GUP-fast"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99662
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Out-of-bounds write in GUP-fast via zero page count"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99677
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: XFS: information disclosure via improper pNFS layout range validation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99679
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: xfs: Denial of Service via invalid pNFS LAYOUTCOMMIT range"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99707
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: privilege escalation via missing TLB flush in khugepaged"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99709
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Use-after-free via integer overflow in IP fragment reassembly"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99754
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via unterminated iSCSI session identifier"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99758
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: sctp: Denial of Service via missing chunk padding check in sctp_init_cause()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99785
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Out-of-bounds write via oversized 9p virtio mount tag"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99805
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Information disclosure and denial of service via nested VLAN tag processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99806
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99807
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99809
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Unauthorized write access via improper VFIO memory mapping permissions"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99812
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via slab out-of-bounds write in NTFS3"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99835
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Use-after-free in packet sockets via oversized transmit ring frames"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99858
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via out-of-bounds write in nvmet-rdma"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99889
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: ceph: Memory corruption via malformed extended attribute name lengths"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99895
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via malformed bucket entries in libceph"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99896
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Out-of-bounds write via integer overflow in Ceph readdir reply handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99902
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of Service via out-of-bounds read in libceph"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99915
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: memory corruption via premature page table walk termination"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99935
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of service via integer overflow in iSCSI TCP subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-99953
-  reason: "linux-libc-dev in create-ignores/node-unit-test:local (debian 12.15) - No fix reported"
+  title: "kernel: kernel: Denial of service via memory exhaustion in exportfs"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2019-19449
+  title: "kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_build_segment_manager in fs/f2fs/segment.c"
+  severity: HIGH
+  status: fix_deferred
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-12495
+  title: "OpenEXR: OpenEXR: Remote Code Execution via malicious EXR file parsing"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-12839
+  title: "OpenEXR: OpenEXR: Remote Code Execution via Heap-based Buffer Overflow in EXR File Parsing"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2025-12840
+  title: "OpenEXR: OpenEXR: Remote Code Execution via EXR file parsing heap-based buffer overflow"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libopenexr-3-1-30, libopenexr-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-106553
+  title: "openssh: OpenSSH: Credential disclosure via failed GSSAPI authentication"
+  severity: HIGH
+  status: fix_deferred
+  reason: "openssh-client in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-106555
+  title: "openssh: OpenSSH: Information disclosure via GSSAPI authentication state persistence"
+  severity: HIGH
+  status: fix_deferred
+  reason: "openssh-client in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-106583
+  title: "openssh: openssh: Command injection via unvalidated command-line username"
+  severity: HIGH
+  status: fix_deferred
+  reason: "openssh-client in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-113351
+  title: "expat: expat: Denial of Service via improper memory tracking in XML_ParserReset"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libexpat1, libexpat1-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-115506
+  title: "expat: expat: Denial of Service via delayed entity amplification detection"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libexpat1, libexpat1-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-11822
+  title: "sqlite: SQLite: Arbitrary code execution via crafted FTS5 full-text search data"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libsqlite3-0, libsqlite3-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-11824
+  title: "sqlite: SQLite: Arbitrary code execution and crash via heap-based buffer overflow in FTS5"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libsqlite3-0, libsqlite3-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-12064
+  title: "curl: curl: SSH host verification bypass when using schemeless URLs with SFTP/SCP"
+  severity: HIGH
+  status: fix_deferred
+  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-16742
+  title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libnss-systemd, libpam-systemd, libsystemd-shared, libsystemd0, libudev1, systemd, systemd-sysv, systemd-timesyncd in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-41992
+  title: "gzip: gzip: Information disclosure via global buffer overflow in LZH decompression"
+  severity: HIGH
+  status: fix_deferred
+  reason: "gzip in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-54369
+  title: "acl: Symlink traversal privilege escalation via libacl functions"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libacl1 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58010
+  title: "glib: buffer over-read in glib/gvariant-serialiser.c via gvs_tuple_is_normal()"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58011
+  title: "glib: out-of-bounds read in glib/gdatetime.c:g_date_time_get_ymd via invalid GDateTime"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58012
+  title: "glib: buffer over-read in g_regex_replace() via glib/gregex.c:string_append() and g_utf8_next_char()"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58013
+  title: "glib: buffer over-read in glib/giochannel.c via \"g_io_channel_read_line_backend\""
+  severity: HIGH
+  status: fix_deferred
+  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58014
+  title: "glib: off-by-one error in glib/gkeyfile.c via \"g_key_file_get_locale_string_list\""
+  severity: HIGH
+  status: fix_deferred
+  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58015
+  title: "glib: path traversal in glib/gio/gdbusauthmechanismsha1.c via keyring_lookup_entry and mechanism_client_data_receive"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libglib2.0-0, libglib2.0-bin, libglib2.0-data, libglib2.0-dev, libglib2.0-dev-bin in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58471
+  title: "wget: GNU Wget: Heap buffer overflow via server-supplied filename leads to memory corruption"
+  severity: HIGH
+  status: fix_deferred
+  reason: "wget in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-58472
+  title: "wget: GNU Wget: Arbitrary code execution or denial of service via crafted HTML attribute"
+  severity: HIGH
+  status: fix_deferred
+  reason: "wget in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-59999
+  title: "openssh: OpenSSH sshd: Security bypass due to incorrect handling of forwarding and tunneling options"
+  severity: HIGH
+  status: fix_deferred
+  reason: "openssh-client in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-60000
+  title: "openssh: OpenSSH: Denial of Service via excessive GSSAPI authentication attempts"
+  severity: HIGH
+  status: fix_deferred
+  reason: "openssh-client in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-74860
+  title: "libxml2: double-free/UAF in libxml2 Python bindings"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxml2, libxml2-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-8286
+  title: "curl: curl: Insecure connection establishment due to TLS configuration mismatch"
+  severity: HIGH
+  status: fix_deferred
+  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-8458
+  title: "curl: libcurl: Unauthorized connection reuse due to a logical error"
+  severity: HIGH
+  status: fix_deferred
+  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-86138
+  title: "libxml2: libxml2: Arbitrary code execution via heap-based buffer overflow"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxml2, libxml2-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-86140
+  title: "libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxml2, libxml2-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-86142
+  title: "libxml2: libxml2: Heap-based buffer overflow in xmlXPtrEval due to xpointer length saturation"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxml2, libxml2-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-86143
+  title: "libxml2: libxml2: Data integrity issues due to integer overflow in write callbacks"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxml2, libxml2-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-86144
+  title: "libxml2: libxml2: Information disclosure, SSRF, or denial of service due to improper parseFlags propagation."
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxml2, libxml2-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-88806
+  title: "libX11: libX11: Heap-based buffer overflow via malicious X server"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libx11-6, libx11-data, libx11-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-88807
+  title: "libXrender: libXrender: Code injection via heap overflow in RenderQueryPictFormats"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxrender-dev, libxrender1 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-8927
+  title: "curl: Information disclosure due to uncleared proxy authentication state"
+  severity: HIGH
+  status: fix_deferred
+  reason: "curl, libcurl3-gnutls, libcurl4, libcurl4-openssl-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-94286
+  title: "libXtst: libXtst: Denial of Service via out-of-bounds read in RECORD reply parser"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libxtst6 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-9538
+  title: "perl-Archive-Tar: perl-Archive-Tar: Denial of Service via crafted tar header with large entry size"
+  severity: HIGH
+  status: fix_deferred
+  reason: "libperl5.36, perl, perl-base, perl-modules-5.36 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2013-7445
+  title: "kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects"
+  severity: HIGH
+  status: will_not_fix
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2023-39616
+  title: "AOMedia v3.0.0 to v3.5.0 was discovered to contain an invalid read mem ..."
+  severity: HIGH
+  status: will_not_fix
+  reason: "libaom3 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2023-52355
+  title: "libtiff: TIFFRasterScanlineSize64 produce too-big size and could cause OOM"
+  severity: HIGH
+  status: will_not_fix
+  reason: "libtiff-dev, libtiff6, libtiffxx6 in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-31568
+  title: "kernel: s390/mm: Add missing secure storage access fixups for donated memory"
+  severity: HIGH
+  status: will_not_fix
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-46219
+  title: "kernel: spi: mpc52xx: fix use-after-free on unbind"
+  severity: HIGH
+  status: will_not_fix
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-46293
+  title: "kernel: clk: microchip: mpfs-ccc: fix out of bounds access during output registration"
+  severity: HIGH
+  status: will_not_fix
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31

@@ -1,64 +1,127 @@
 ignores:
 - id: CVE-2026-140230
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140231
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140234
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140235
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140236
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140238
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140239
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140240
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.2"
   expires: 2026-12-31
 - id: CVE-2026-140241
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140242
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 7.5.24"
   expires: 2026-12-31
 - id: CVE-2026-140244
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140245
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140246
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140247
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140248
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140249
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140250
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140251
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140252
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-23949
+  title: "jaraco.context: jaraco.context: Path traversal via malicious tar archives"
+  severity: HIGH
+  status: fixed
   reason: "jaraco.context in Python - fixed in 6.1.0"
   expires: 2026-12-31
 - id: CVE-2026-24049
+  title: "wheel: wheel: Privilege Escalation or Arbitrary Code Execution via malicious wheel file unpacking"
+  severity: HIGH
+  status: fixed
   reason: "wheel in Python - fixed in 0.46.2"
   expires: 2026-12-31

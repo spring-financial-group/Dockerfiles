@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Generates <image-dir>/.docksec-ignore.yml covering every finding in the image's docksec JSON report.
-# Runs docksec first if the report doesn't exist yet. Skips writing the file if there are no findings.
+# Runs docksec first if the report doesn't exist yet. Writes an empty list if there are no findings.
+# docksec only reads id, reason and expires. title, severity and status are there for reviewers.
 #
 # Usage: scripts/create-ignores.sh [--build] [--trivydb] <image-dir> [image-ref]   # e.g. dockerfiles/frontend/node
 #        scripts/create-ignores.sh [--build] [--trivydb] --all     # every dockerfiles/<group>/<image> directory, in parallel
@@ -55,13 +56,13 @@ create_ignores() {
   out="${image_dir}/.docksec-ignore.yml"
 
   if [ "$build" = true ]; then
-    docker build --platform "$platform" -t "$image_ref" "$image_dir" || return 1
+    docker build --pull --no-cache --platform "$platform" -t "$image_ref" "$image_dir" || return 1
     rm -f "$report"
   fi
 
   if [ ! -s "$report" ]; then
     # shellcheck disable=SC2086 # docksec_flags is deliberately word-split
-    docksec -i "$image_ref" --image-only $docksec_flags --format json --output-dir "$image_dir" || return 1
+    docksec -i "$image_ref" --image-only --no-cache $docksec_flags --format json --output-dir "$image_dir" || return 1
   fi
   if [ ! -s "$report" ]; then
     echo "Report not found: $report" >&2
@@ -70,18 +71,29 @@ create_ignores() {
 
   count=$(jq '.vulnerabilities // [] | length' "$report") || return 1
   if [ "$count" -eq 0 ]; then
-    echo "No findings for $image_ref - skipping $out"
+    echo "ignores: []" > "$out"
+    echo "No findings for $image_ref - wrote an empty $out"
     return
   fi
 
-  jq -r --arg expires "$expires" '
-    def clean: gsub("\""; "'"'"'");
+  # tojson because a JSON string is a valid YAML double-quoted scalar, and titles can contain quotes.
+  jq -r --arg expires "$expires" --arg ref "$image_ref" '
+    def target: if startswith($ref + " (") and endswith(")") then .[($ref | length) + 2:-1] else . end;
+    def joined(f): [.[] | f | select(. != null and . != "")] | unique | join(", ");
+    def rank(order): [.[] as $v | (order | index($v)) // (order | length)] | min;
     "ignores:",
-    ( .vulnerabilities | group_by(.VulnerabilityID)[]
+    ( .vulnerabilities | group_by(.VulnerabilityID)
+      | sort_by(
+          (map(.Severity) | rank(["CRITICAL", "HIGH", "MEDIUM", "LOW"])),
+          (map(.Status) | rank(["fixed", "affected", "fix_deferred", "will_not_fix", "end_of_life"])),
+          .[0].VulnerabilityID)[]
+      | joined(.FixedVersion) as $fixed
       | "- id: \(.[0].VulnerabilityID)",
-        "  reason: \"\([.[].PkgName] | unique | join(", ") | clean) in \([.[].Target] | unique | join(", ") | clean) - \(
-            [.[].FixedVersion | select(. != null and . != "")] | unique
-            | if length == 0 then "No fix reported" else "fixed in " + join(", ") end)\"",
+        ( joined(.Title) | select(. != "") | "  title: \(tojson)" ),
+        "  severity: \(joined(.Severity))",
+        ( joined(.Status) | select(. != "") | "  status: \(.)" ),
+        "  reason: \("\(joined(.PkgName)) in \(joined(.Target | target)) - \(
+            if $fixed == "" then "No fix reported" else "fixed in " + $fixed end)" | tojson)",
         "  expires: \($expires)" )
   ' "$report" > "$out" || return 1
 
