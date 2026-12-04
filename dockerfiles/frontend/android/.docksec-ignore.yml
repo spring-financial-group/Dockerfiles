@@ -194,6 +194,9 @@ ignores:
 - id: CVE-2026-105437
   reason: "git, git-man in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-106451
+  reason: "at.yawk.lz4:lz4-java in Java - fixed in 1.11.4"
+  expires: 2026-12-31
 - id: CVE-2026-106553
   reason: "openssh-client in create-ignores/android:local (debian 12.15) - No fix reported"
   expires: 2026-12-31
