@@ -69,7 +69,7 @@ ignores:
   title: "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.26.10, 1.27.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.26.10, 1.27.3"
   expires: 2026-12-31
 - id: CVE-2026-24051
   title: "opentelemetry-go: OpenTelemetry-Go Affected by Arbitrary Code Execution via PATH Hijacking"
@@ -81,7 +81,7 @@ ignores:
   title: "net/url: Incorrect parsing of IPv6 host literals in net/url"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.8, 1.26.1"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.8, 1.26.1"
   expires: 2026-12-31
 - id: CVE-2026-25681
   title: "golang.org/x/net/html: golang.org/x/net/html: Arbitrary code execution via Cross-Site Scripting"
@@ -99,61 +99,61 @@ ignores:
   title: "crypto/x509: golang: golang crypto/x509: Denial of Service via excessive processing of DNS SAN entries"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.11, 1.26.4"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.11, 1.26.4"
   expires: 2026-12-31
 - id: CVE-2026-32280
   title: "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.9, 1.26.2"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.9, 1.26.2"
   expires: 2026-12-31
 - id: CVE-2026-32281
   title: "crypto/x509: golang: Go crypto/x509: Denial of Service via inefficient certificate chain validation"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.9, 1.26.2"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.9, 1.26.2"
   expires: 2026-12-31
 - id: CVE-2026-32283
   title: "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.9, 1.26.2"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.9, 1.26.2"
   expires: 2026-12-31
 - id: CVE-2026-33811
   title: "net: golang: Go net package: Denial of Service via long CNAME response in LookupCNAME"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.10, 1.26.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-33814
   title: "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame"
   severity: HIGH
   status: fixed
-  reason: "golang.org/x/net, stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 0.53.0, 1.25.10, 1.26.3"
+  reason: "golang.org/x/net, stdlib in usr/local/bin/tfsec - fixed in 0.53.0, 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-33818
   title: "encoding/asn1: golang: Go encoding/asn1: Denial of Service via excessive recursion in Unmarshal"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-39820
   title: "net/mail: golang: Go net/mail: Denial of Service via crafted email inputs"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.10, 1.26.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-39821
   title: "golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing"
   severity: HIGH
   status: fixed
-  reason: "golang.org/x/net, stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 0.57.0, 1.25.13, 1.26.6, 1.27.0-rc.3"
+  reason: "golang.org/x/net, stdlib in usr/local/bin/tfsec - fixed in 0.57.0, 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-39822
   title: "golang: Go os.Root: Symlink following vulnerability allows directory traversal"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.12, 1.26.5, 1.27.0-rc.2"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.12, 1.26.5, 1.27.0-rc.2"
   expires: 2026-12-31
 - id: CVE-2026-39828
   title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Unauthorized command execution via discarded SSH permissions"
@@ -195,7 +195,7 @@ ignores:
   title: "net: golang: Go net package: Denial of Service via NUL byte in Dial and LookupPort on Windows"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.10, 1.26.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-39883
   title: "github.com/open-telemetry/opentelemetry-go: OpenTelemetry-Go: Arbitrary code execution via PATH hijacking on BSD/Solaris"
@@ -207,13 +207,13 @@ ignores:
   title: "net/mail: golang: net/mail: Denial of Service via pathological email address parsing"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.10, 1.26.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-42504
   title: "mime: golang: Golang MIME: Denial of Service via maliciously-crafted MIME header"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.11, 1.26.4"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.11, 1.26.4"
   expires: 2026-12-31
 - id: CVE-2026-42508
   title: "golang.org/x/crypto/ssh/knownhosts: golang: golang.org/x/crypto/ssh/knownhosts: Revocation bypass via unchecked SignatureKey"
@@ -267,7 +267,7 @@ ignores:
   title: "net/http: golang: Go net/http: Unencrypted HTTP/2 connections vulnerable to Denial of Service"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56854
   title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Authentication bypass due to unenforced source-address restrictions"
@@ -279,25 +279,25 @@ ignores:
   title: "html/template: golang: Go html/template: Cross-Site Scripting via pathological input"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56859
   title: "encoding/xml: golang: Go: Denial of Service via XML decoding recursion depth issue"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56860
   title: "net/url: golang: golang net/url: Denial of Service from quadratic complexity in path resolution"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56862
   title: "crypto/tls: golang: Golang crypto/tls: Denial of Service via indefinite KeyUpdate messages"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-63209
   title: "github.com/klauspost/compress: klauspost/compress: Denial of Service via integer overflow in dictionary processing"
@@ -321,13 +321,13 @@ ignores:
   title: "net/http: golang: golang: Denial of Service via crafted HTTP Range headers"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.26.9, 1.27.2"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31
 - id: CVE-2026-78669
   title: "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
   severity: HIGH
   status: fixed
-  reason: "golang.org/x/net, stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 0.60.0, 1.26.9, 1.27.2"
+  reason: "golang.org/x/net, stdlib in usr/local/bin/tfsec - fixed in 0.60.0, 1.26.9, 1.27.2"
   expires: 2026-12-31
 - id: CVE-2026-84304
   title: "google.golang.org/grpc: gRPC-Go: Denial of Service via HTTP/2 DATA Frame Fragmentation"
@@ -345,7 +345,7 @@ ignores:
   title: "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
   severity: HIGH
   status: fixed
-  reason: "stdlib in usr/local/bin/tfsec, usr/local/go/bin/go, usr/local/go/bin/gofmt, usr/local/go/pkg/tool/linux_amd64/addr2line, usr/local/go/pkg/tool/linux_amd64/asm, usr/local/go/pkg/tool/linux_amd64/buildid, usr/local/go/pkg/tool/linux_amd64/cgo, usr/local/go/pkg/tool/linux_amd64/compile, usr/local/go/pkg/tool/linux_amd64/covdata, usr/local/go/pkg/tool/linux_amd64/cover, usr/local/go/pkg/tool/linux_amd64/doc, usr/local/go/pkg/tool/linux_amd64/fix, usr/local/go/pkg/tool/linux_amd64/link, usr/local/go/pkg/tool/linux_amd64/nm, usr/local/go/pkg/tool/linux_amd64/objdump, usr/local/go/pkg/tool/linux_amd64/pack, usr/local/go/pkg/tool/linux_amd64/pprof, usr/local/go/pkg/tool/linux_amd64/preprofile, usr/local/go/pkg/tool/linux_amd64/test2json, usr/local/go/pkg/tool/linux_amd64/trace, usr/local/go/pkg/tool/linux_amd64/vet - fixed in 1.26.9, 1.27.2"
+  reason: "stdlib in usr/local/bin/tfsec - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31
 - id: GHSA-hrxh-6v49-42gf
   title: "gRPC-Go: xDS RBAC and HTTP/2 Vulnerabilities"
