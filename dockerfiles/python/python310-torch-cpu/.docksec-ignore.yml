@@ -1979,6 +1979,54 @@ ignores:
   status: affected
   reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-142790
+  title: "kernel: kernel: Denial of service via out-of-bounds read in SMB client"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142808
+  title: "kernel: kernel: Denial of service via out-of-bounds memory access in Logitech HID driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142815
+  title: "kernel: kernel: ksmbd: Denial of service via untracked TCP write queues"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142820
+  title: "kernel: kernel: Denial of Service via buffer overflow in KGDB memory read handler"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142844
+  title: "kernel: kernel: Denial of service via unvalidated rate index in MediaTek Wi-Fi driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142870
+  title: "kernel: kernel: information disclosure via improper extended attribute validation in ntfs3"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142907
+  title: "kernel: kernel: Denial of Service via Bluetooth L2CAP use-after-free"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142924
+  title: "kernel: kernel: Denial of service via use-after-free in siw_get_base_qp()"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-23004
   title: "kernel: dst: fix races in rt6_uncached_list_del() and rt_del_uncached_list()"
   severity: HIGH

@@ -71,6 +71,12 @@ ignores:
   status: will_not_fix
   reason: "zlib1g, zlib1g-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-140229
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
 - id: CVE-2026-140230
   title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
   severity: HIGH
@@ -229,12 +235,6 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2024-21803
   title: "kernel: bluetooth: use-after-free vulnerability in af_bluetooth.c"
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 12.15 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2024-21963
-  title: "An out-of-bounds read vulnerability in the IOMMU could allow a malicio ..."
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 12.15 - No fix reported"
@@ -509,6 +509,12 @@ ignores:
   status: affected
   reason: "git, git-man in debian 12.15 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-115791
+  title: "When tarfile or zipfile command line interface (CLI) is used to  decom ..."
+  severity: HIGH
+  status: affected
+  reason: "libpython3.11-minimal, libpython3.11-stdlib, python3.11, python3.11-minimal in debian 12.15 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-117610
   title: "expat: expat: Denial of Service via NULL pointer dereference in external entity parsing"
   severity: HIGH
@@ -550,12 +556,6 @@ ignores:
   severity: HIGH
   status: affected
   reason: "libsqlite3-0, libsqlite3-dev in debian 12.15 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-12912
-  title: "libtiff: libtiff: Heap-based buffer overflow via crafted PixarLog-compressed TIFF image"
-  severity: HIGH
-  status: affected
-  reason: "libtiff-dev, libtiff6, libtiffxx6 in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-137992
   title: "expat: expat: Denial of Service via duplicate XML attribute declarations"
@@ -607,6 +607,12 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2026-139077
   title: "kernel: kernel: Unauthorized memory access via zero-size notifier allocation in Nouveau driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-139082
+  title: "kernel: kernel: Denial of Service via race condition in Bluetooth L2CAP"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 12.15 - No fix reported"
@@ -1229,12 +1235,6 @@ ignores:
   status: affected
   reason: "linux-libc-dev in debian 12.15 - No fix reported"
   expires: 2026-12-31
-- id: CVE-2026-143295
-  title: "kernel: kernel: Unauthorized disk access via malformed GPT partition entries"
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 12.15 - No fix reported"
-  expires: 2026-12-31
 - id: CVE-2026-143330
   title: "kernel: kernel: Denial of service via use-after-free in vhost-vDPA subsystem"
   severity: HIGH
@@ -1312,6 +1312,18 @@ ignores:
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143448
+  title: "kernel: kernel: bnxt_re: Denial of service via unvalidated SRQ parameters"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 12.15 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-144663
+  title: "mariadb: mariadb: Denial of service via stack-based buffer overflow during Galera replication"
+  severity: HIGH
+  status: affected
+  reason: "libmariadb-dev, libmariadb-dev-compat, libmariadb3, mariadb-common in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-27622
   title: "openexr: OpenEXR: Arbitrary code execution via integer overflow in EXR file processing"
@@ -1408,12 +1420,6 @@ ignores:
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 12.15 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-52490
-  title: "libtiff: libtiff: Arbitrary code execution via process_command_opts() function"
-  severity: HIGH
-  status: affected
-  reason: "libtiff-dev, libtiff6, libtiffxx6 in debian 12.15 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-53091
   title: "kernel: net: pull headers in qdisc_pkt_len_segs_init()"

@@ -17,6 +17,12 @@ ignores:
   status: fixed
   reason: "busybox, busybox-binsh, ssl_client in alpine 3.24.4 - fixed in 1.37.0-r32"
   expires: 2026-12-31
+- id: CVE-2026-140229
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
 - id: CVE-2026-140230
   title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
   severity: HIGH
