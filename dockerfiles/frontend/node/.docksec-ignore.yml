@@ -1,67 +1,139 @@
 ignores:
 - id: CVE-2026-107494
-  reason: "libcrypto3, libssl3 in create-ignores/node:local (alpine 3.24.4) - fixed in 3.5.10-r0"
+  title: "openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing"
+  severity: HIGH
+  status: fixed
+  reason: "libcrypto3, libssl3 in alpine 3.24.4 - fixed in 3.5.10-r0"
   expires: 2026-12-31
 - id: CVE-2026-124709
-  reason: "libcrypto3, libssl3 in create-ignores/node:local (alpine 3.24.4) - fixed in 3.5.9-r2"
+  title: "openssl: openssl: Denial of Service via memory leak in QUIC stream handling"
+  severity: HIGH
+  status: fixed
+  reason: "libcrypto3, libssl3 in alpine 3.24.4 - fixed in 3.5.9-r2"
   expires: 2026-12-31
 - id: CVE-2026-140044
-  reason: "busybox, busybox-binsh, ssl_client in create-ignores/node:local (alpine 3.24.4) - fixed in 1.37.0-r32"
+  title: "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+  severity: HIGH
+  status: fixed
+  reason: "busybox, busybox-binsh, ssl_client in alpine 3.24.4 - fixed in 1.37.0-r32"
+  expires: 2026-12-31
+- id: CVE-2026-140229
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140230
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140231
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140234
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140235
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140236
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140238
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140239
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140240
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.2"
   expires: 2026-12-31
 - id: CVE-2026-140241
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140242
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 7.5.24"
   expires: 2026-12-31
 - id: CVE-2026-140244
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140245
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140246
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140247
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140248
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140249
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140250
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140251
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140252
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31

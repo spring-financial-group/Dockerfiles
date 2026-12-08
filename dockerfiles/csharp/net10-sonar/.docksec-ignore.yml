@@ -1,58 +1,115 @@
 ignores:
 - id: CVE-2026-111943
+  title: "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.26.10, 1.27.3"
   expires: 2026-12-31
 - id: CVE-2026-27145
+  title: "crypto/x509: golang: golang crypto/x509: Denial of Service via excessive processing of DNS SAN entries"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.11, 1.26.4"
   expires: 2026-12-31
 - id: CVE-2026-33818
+  title: "encoding/asn1: golang: Go encoding/asn1: Denial of Service via excessive recursion in Unmarshal"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-39821
+  title: "golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/net, stdlib in usr/local/bin/jx - fixed in 0.57.0, 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-39822
+  title: "golang: Go os.Root: Symlink following vulnerability allows directory traversal"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.12, 1.26.5, 1.27.0-rc.2"
   expires: 2026-12-31
 - id: CVE-2026-42504
+  title: "mime: golang: Golang MIME: Denial of Service via maliciously-crafted MIME header"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.11, 1.26.4"
   expires: 2026-12-31
 - id: CVE-2026-46600
+  title: "golang.org/x/net/dns/dnsmessage: golang.org/x/net/dns/dnsmessage: Denial of Service via invalid DNS record parsing"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/net, stdlib in usr/local/bin/jx - fixed in 0.56.0, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56851
+  title: "golang.org/x/text: golang.org/x/text: Denial of Service via out-of-bounds slice error in Nickname profile"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/text in usr/local/bin/jx - fixed in 0.41.0"
   expires: 2026-12-31
 - id: CVE-2026-56852
+  title: "golang.org/x/text: golang.org/x/text: Denial of Service via invalid UTF-8 input"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/text in usr/local/bin/jx - fixed in 0.39.0"
   expires: 2026-12-31
 - id: CVE-2026-56853
+  title: "net/http: golang: Go net/http: Unencrypted HTTP/2 connections vulnerable to Denial of Service"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56854
+  title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Authentication bypass due to unenforced source-address restrictions"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in usr/local/bin/jx - fixed in 0.55.0"
   expires: 2026-12-31
 - id: CVE-2026-56858
+  title: "html/template: golang: Go html/template: Cross-Site Scripting via pathological input"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56859
+  title: "encoding/xml: golang: Go: Denial of Service via XML decoding recursion depth issue"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56860
+  title: "net/url: golang: golang net/url: Denial of Service from quadratic complexity in path resolution"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56862
+  title: "crypto/tls: golang: Golang crypto/tls: Denial of Service via indefinite KeyUpdate messages"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-78661
+  title: "golang.org/x/net/html: golang.org/x/net/html: Denial of Service via crafted HTML input"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/net in usr/local/bin/jx - fixed in 0.62.0"
   expires: 2026-12-31
 - id: CVE-2026-78667
+  title: "net/http: golang: golang: Denial of Service via crafted HTTP Range headers"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31
 - id: CVE-2026-78669
+  title: "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/net, stdlib in usr/local/bin/jx - fixed in 0.60.0, 1.26.9, 1.27.2"
   expires: 2026-12-31
 - id: CVE-2026-97031
+  title: "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in usr/local/bin/jx - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31

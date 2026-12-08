@@ -1,97 +1,187 @@
 ignores:
-- id: CVE-2025-69720
-  reason: "libtinfo6, ncurses-base, ncurses-bin in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-107494
-  reason: "libssl3t64, openssl-provider-legacy in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-119373
-  reason: "libsqlite3-0 in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-119374
-  reason: "libsqlite3-0 in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-119379
-  reason: "libsqlite3-0 in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-124709
-  reason: "libssl3t64, openssl-provider-legacy in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+- id: CVE-2026-140229
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140230
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140231
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140234
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140235
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140236
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140238
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140239
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140240
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.2"
   expires: 2026-12-31
 - id: CVE-2026-140241
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140242
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.0.0 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 7.5.24"
   expires: 2026-12-31
 - id: CVE-2026-140244
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140245
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140246
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140247
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140248
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140249
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140250
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.5 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140251
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140252
+  title: "node-tar is a tar archive manipulation library for Node.js. From 7.5.2 ..."
+  severity: HIGH
+  status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
+- id: CVE-2025-69720
+  title: "ncurses: ncurses: Buffer overflow vulnerability may lead to arbitrary code execution."
+  severity: HIGH
+  status: affected
+  reason: "libtinfo6, ncurses-base, ncurses-bin in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-119373
+  title: "sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-119374
+  title: "sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-119379
+  title: "sqlite: sqlite: Arbitrary code execution via crafted session changesets"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-16742
-  reason: "libsystemd0, libudev1 in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+  title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
+  severity: HIGH
+  status: affected
+  reason: "libsystemd0, libudev1 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-54369
-  reason: "libacl1 in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+  title: "acl: Symlink traversal privilege escalation via libacl functions"
+  severity: HIGH
+  status: affected
+  reason: "libacl1 in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-76642
-  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks"
+  severity: HIGH
+  status: affected
+  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-78408
-  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority"
+  severity: HIGH
+  status: affected
+  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-78409
-  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks"
+  severity: HIGH
+  status: affected
+  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-78410
-  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+  title: "util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection"
+  severity: HIGH
+  status: affected
+  reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
   expires: 2026-12-31
 - id: CVE-2026-9538
-  reason: "perl-base in create-ignores/node-debian13-slim:local (debian 13.8) - No fix reported"
+  title: "perl-Archive-Tar: perl-Archive-Tar: Denial of Service via crafted tar header with large entry size"
+  severity: HIGH
+  status: fix_deferred
+  reason: "perl-base in debian 13.8 - No fix reported"
   expires: 2026-12-31

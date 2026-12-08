@@ -1,184 +1,367 @@
 ignores:
+- id: CVE-2023-24538
+  title: "golang: html/template: backticks not treated as string delimiters"
+  severity: CRITICAL
+  status: fixed
+  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.8, 1.20.3"
+  expires: 2026-12-31
+- id: CVE-2023-24540
+  title: "golang: html/template: improper handling of JavaScript whitespace"
+  severity: CRITICAL
+  status: fixed
+  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.9, 1.20.4"
+  expires: 2026-12-31
+- id: CVE-2024-24790
+  title: "golang: net/netip: Unexpected behavior from Is methods for IPv4-mapped IPv6 addresses"
+  severity: CRITICAL
+  status: fixed
+  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.21.11, 1.22.4"
+  expires: 2026-12-31
+- id: CVE-2025-68121
+  title: "crypto/tls: crypto/tls: Incorrect certificate validation during TLS session resumption"
+  severity: CRITICAL
+  status: fixed
+  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.24.13, 1.25.7, 1.26.0-rc.3"
+  expires: 2026-12-31
 - id: CVE-2022-41720
+  title: "golang: os, net/http: avoid escapes from os.DirFS and http.Dir on Windows"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.18.9, 1.19.4"
   expires: 2026-12-31
 - id: CVE-2022-41722
+  title: "golang: path/filepath: path-filepath filepath.Clean path traversal"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.6, 1.20.1"
   expires: 2026-12-31
 - id: CVE-2022-41723
+  title: "golang.org/x/net/http2: avoid quadratic complexity in HPACK decoding"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.6, 1.20.1"
   expires: 2026-12-31
 - id: CVE-2022-41724
+  title: "golang: crypto/tls: large handshake records may cause panics"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.6, 1.20.1"
   expires: 2026-12-31
 - id: CVE-2022-41725
+  title: "golang: net/http, mime/multipart: denial of service from excessive resource consumption"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.6, 1.20.1"
   expires: 2026-12-31
 - id: CVE-2023-24534
+  title: "golang: net/http, net/textproto: denial of service from excessive memory allocation"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.8, 1.20.3"
   expires: 2026-12-31
 - id: CVE-2023-24536
+  title: "golang: net/http, net/textproto, mime/multipart: denial of service from excessive resource consumption"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.8, 1.20.3"
   expires: 2026-12-31
 - id: CVE-2023-24537
-  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.8, 1.20.3"
-  expires: 2026-12-31
-- id: CVE-2023-24538
+  title: "golang: go/parser: Infinite loop in parsing"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.8, 1.20.3"
   expires: 2026-12-31
 - id: CVE-2023-24539
-  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.9, 1.20.4"
-  expires: 2026-12-31
-- id: CVE-2023-24540
+  title: "golang: html/template: improper sanitization of CSS values"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.9, 1.20.4"
   expires: 2026-12-31
 - id: CVE-2023-29400
+  title: "golang: html/template: improper handling of empty HTML attributes"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.9, 1.20.4"
   expires: 2026-12-31
 - id: CVE-2023-29403
+  title: "golang: runtime: unexpected behavior of setuid/setgid binaries"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.19.10, 1.20.5"
   expires: 2026-12-31
 - id: CVE-2023-39325
+  title: "golang: net/http, x/net/http2: rapid stream resets can cause excessive work (CVE-2023-44487)"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.20.10, 1.21.3"
   expires: 2026-12-31
 - id: CVE-2023-45283
+  title: "The filepath package does not recognize paths with a \\??\\ prefix as sp ..."
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.20.11, 1.21.4, 1.20.12, 1.21.5"
   expires: 2026-12-31
 - id: CVE-2023-45287
+  title: "golang: crypto/tls: Timing Side Channel attack in RSA based TLS key exchanges."
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.20.0"
   expires: 2026-12-31
 - id: CVE-2023-45288
+  title: "golang: net/http, x/net/http2: unlimited number of CONTINUATION frames causes DoS"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.21.9, 1.22.2"
   expires: 2026-12-31
-- id: CVE-2024-24790
-  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.21.11, 1.22.4"
-  expires: 2026-12-31
 - id: CVE-2024-34156
+  title: "encoding/gob: golang: Calling Decoder.Decode on a message which contains deeply nested structures can cause a panic due to stack exhaustion"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.22.7, 1.23.1"
   expires: 2026-12-31
 - id: CVE-2024-45337
+  title: "golang.org/x/crypto/ssh: Misuse of ServerConfig.PublicKeyCallback may cause authorization bypass in golang.org/x/crypto"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.31.0"
   expires: 2026-12-31
 - id: CVE-2025-22869
+  title: "golang.org/x/crypto/ssh: Denial of Service in the Key Exchange of golang.org/x/crypto/ssh"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.35.0"
   expires: 2026-12-31
 - id: CVE-2025-30204
+  title: "golang-jwt/jwt: jwt-go allows excessive memory allocation during header parsing"
+  severity: HIGH
+  status: fixed
   reason: "github.com/golang-jwt/jwt/v4 in bin/docker-credential-acr-env - fixed in 4.5.2"
   expires: 2026-12-31
 - id: CVE-2025-47913
+  title: "golang.org/x/crypto/ssh/agent: golang.org/x/crypto/ssh/agent: SSH client panic due to unexpected SSH_AGENT_SUCCESS"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.43.0"
   expires: 2026-12-31
 - id: CVE-2025-61726
+  title: "golang: net/url: Memory exhaustion in query parameter parsing in net/url"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.24.12, 1.25.6"
   expires: 2026-12-31
 - id: CVE-2025-61729
+  title: "crypto/x509: golang: Denial of Service due to excessive resource consumption via crafted certificate"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.24.11, 1.25.5"
   expires: 2026-12-31
-- id: CVE-2025-68121
-  reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.24.13, 1.25.7, 1.26.0-rc.3"
-  expires: 2026-12-31
 - id: CVE-2026-111943
+  title: "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.26.10, 1.27.3"
   expires: 2026-12-31
 - id: CVE-2026-140044
-  reason: "busybox, busybox-binsh, ssl_client in create-ignores/helmfile:local (alpine 3.21.10) - fixed in 1.37.0-r15"
+  title: "busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root"
+  severity: HIGH
+  status: fixed
+  reason: "busybox, busybox-binsh, ssl_client in alpine 3.21.10 - fixed in 1.37.0-r15"
   expires: 2026-12-31
 - id: CVE-2026-25679
+  title: "net/url: Incorrect parsing of IPv6 host literals in net/url"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.8, 1.26.1"
   expires: 2026-12-31
 - id: CVE-2026-27145
+  title: "crypto/x509: golang: golang crypto/x509: Denial of Service via excessive processing of DNS SAN entries"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.11, 1.26.4"
   expires: 2026-12-31
 - id: CVE-2026-32280
+  title: "crypto/x509: crypto/tls: golang: Go: Denial of Service vulnerability in certificate chain building"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.9, 1.26.2"
   expires: 2026-12-31
 - id: CVE-2026-32281
+  title: "crypto/x509: golang: Go crypto/x509: Denial of Service via inefficient certificate chain validation"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.9, 1.26.2"
   expires: 2026-12-31
 - id: CVE-2026-32283
+  title: "crypto/tls: golang: Go crypto/tls: Denial of Service via multiple TLS 1.3 key update messages"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.9, 1.26.2"
   expires: 2026-12-31
 - id: CVE-2026-33811
+  title: "net: golang: Go net package: Denial of Service via long CNAME response in LookupCNAME"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-33814
+  title: "net/http/internal/http2: golang: golang.org/x/net: Go HTTP/2: Denial of Service via malformed SETTINGS_MAX_FRAME_SIZE frame"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-33818
+  title: "encoding/asn1: golang: Go encoding/asn1: Denial of Service via excessive recursion in Unmarshal"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-39820
+  title: "net/mail: golang: Go net/mail: Denial of Service via crafted email inputs"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-39821
+  title: "golang.org/x/net/idna: golang: net/http: golang.org/x/net/idna: Privilege escalation via incorrect Punycode label processing"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-39822
+  title: "golang: Go os.Root: Symlink following vulnerability allows directory traversal"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.12, 1.26.5, 1.27.0-rc.2"
   expires: 2026-12-31
 - id: CVE-2026-39828
+  title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Unauthorized command execution via discarded SSH permissions"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-39829
+  title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Denial of Service via crafted public key with excessive parameters"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-39830
+  title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Denial of Service via resource leak from unsolicited SSH responses"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-39831
+  title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Security key bypass due to missing user presence check"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-39832
+  title: "golang.org/x/crypto/ssh/agent: golang.org/x/crypto/ssh/agent: Security bypass due to improper handling of key restrictions"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-39835
+  title: "golang.org/x/crypto/ssh: golang: golang.org/x/crypto/ssh: Denial of Service via crafted SSH certificate"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-39836
+  title: "net: golang: Go net package: Denial of Service via NUL byte in Dial and LookupPort on Windows"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-42499
+  title: "net/mail: golang: net/mail: Denial of Service via pathological email address parsing"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.10, 1.26.3"
   expires: 2026-12-31
 - id: CVE-2026-42504
+  title: "mime: golang: Golang MIME: Denial of Service via maliciously-crafted MIME header"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.11, 1.26.4"
   expires: 2026-12-31
 - id: CVE-2026-42508
+  title: "golang.org/x/crypto/ssh/knownhosts: golang: golang.org/x/crypto/ssh/knownhosts: Revocation bypass via unchecked SignatureKey"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-46597
+  title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Denial of Service via crafted AES-GCM packet decoder inputs"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.52.0"
   expires: 2026-12-31
 - id: CVE-2026-56851
+  title: "golang.org/x/text: golang.org/x/text: Denial of Service via out-of-bounds slice error in Nickname profile"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/text in bin/docker-credential-acr-env - fixed in 0.41.0"
   expires: 2026-12-31
 - id: CVE-2026-56852
+  title: "golang.org/x/text: golang.org/x/text: Denial of Service via invalid UTF-8 input"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/text in bin/docker-credential-acr-env - fixed in 0.39.0"
   expires: 2026-12-31
 - id: CVE-2026-56853
+  title: "net/http: golang: Go net/http: Unencrypted HTTP/2 connections vulnerable to Denial of Service"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56854
+  title: "golang.org/x/crypto/ssh: golang.org/x/crypto/ssh: Authentication bypass due to unenforced source-address restrictions"
+  severity: HIGH
+  status: fixed
   reason: "golang.org/x/crypto in bin/docker-credential-acr-env - fixed in 0.55.0"
   expires: 2026-12-31
 - id: CVE-2026-56858
+  title: "html/template: golang: Go html/template: Cross-Site Scripting via pathological input"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56859
+  title: "encoding/xml: golang: Go: Denial of Service via XML decoding recursion depth issue"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56860
+  title: "net/url: golang: golang net/url: Denial of Service from quadratic complexity in path resolution"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-56862
+  title: "crypto/tls: golang: Golang crypto/tls: Denial of Service via indefinite KeyUpdate messages"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.25.13, 1.26.6, 1.27.0-rc.3"
   expires: 2026-12-31
 - id: CVE-2026-78667
+  title: "net/http: golang: golang: Denial of Service via crafted HTTP Range headers"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31
 - id: CVE-2026-78669
+  title: "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31
 - id: CVE-2026-97031
+  title: "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
+  severity: HIGH
+  status: fixed
   reason: "stdlib in bin/docker-credential-acr-env - fixed in 1.26.9, 1.27.2"
   expires: 2026-12-31
