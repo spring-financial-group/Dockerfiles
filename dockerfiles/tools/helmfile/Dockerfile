@@ -1,10 +1,11 @@
-FROM jx3mqubebuild.azurecr.io/docker-io/library/alpine:3.21
+FROM jx3mqubebuild.azurecr.io/docker-io/library/alpine:3.24
 
 ENV ACR_ENV_VERSION=0.0.4 \
     HELM_VERSION=4.3.2 \
-    HELMFILE_VERSION=1.8.5
+    HELMFILE_VERSION=1.8.7
 
-RUN apk add --no-cache ca-certificates git bash
+RUN apk upgrade --no-cache \
+    && apk add --no-cache ca-certificates git bash
 
 RUN wget -nv https://github.com/jenkins-x/docker-credential-acr-env/releases/download/v${ACR_ENV_VERSION}/docker-credential-acr-env_${ACR_ENV_VERSION}_linux_amd64.tar.gz \
     && tar -xzvf docker-credential-acr-env_${ACR_ENV_VERSION}_linux_amd64.tar.gz \
