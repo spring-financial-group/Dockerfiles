@@ -755,6 +755,204 @@ ignores:
   status: fixed
   reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
   expires: 2026-12-31
+- id: CVE-2026-143489
+  title: "kernel: kernel: Denial of Service via race condition in i915 driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143507
+  title: "kernel: kernel: Denial of Service via unauthenticated session termination in iSCSI target"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143511
+  title: "kernel: kernel: Out-of-bounds data access via integer overflow in NVMe target file backend"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143514
+  title: "kernel: kernel: Denial of Service in NVMe over TCP target via improper inline data validation"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143522
+  title: "kernel: kernel: Denial of Service via header offset overflow in packet decapsulation"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143526
+  title: "kernel: kernel: Data corruption in XFS via race condition during extent swapping"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143527
+  title: "kernel: kernel: Data corruption via unrevoked pNFS file layouts during XFS extent swapping"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143534
+  title: "kernel: kernel: Denial of service via double free in SCTP subsystem"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143547
+  title: "kernel: kernel: Unauthorized user memory access via RISC-V context switch status leakage"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143551
+  title: "kernel: kernel: Denial of Service via integer overflow in SRPT driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143552
+  title: "kernel: kernel: Denial of Service via zero-length buffer descriptors in SRP target driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143553
+  title: "kernel: kernel: srpt: Denial of Service via out-of-bounds read in indirect descriptor table handling"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143554
+  title: "kernel: kernel: Denial of Service via use-after-free race condition in RDMA Soft-iWARP driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143558
+  title: "kernel: kernel: Denial of service via page cache reference count overflow"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143559
+  title: "kernel: kernel: memory corruption via pagecache folio reference count overflow"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143568
+  title: "kernel: kernel: memory corruption via out-of-bounds page table entry access"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143575
+  title: "kernel: kernel: Denial of Service via invalid sync records in IPVS"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143577
+  title: "kernel: kernel: Denial of Service via improper FTP control port handling in IPVS"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143587
+  title: "kernel: kernel: Denial of Service via out-of-bounds memory access in w83792d driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143606
+  title: "kernel: kernel: Out-of-bounds memory write via integer overflow in virtual framebuffer driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143624
+  title: "kernel: kernel: Out-of-bounds memory write via unvalidated ring size in q6asm-dai audio driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143625
+  title: "kernel: kernel: Out-of-bounds write via missing buffer boundary check in Qualcomm audio driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143630
+  title: "kernel: kernel: Privilege escalation or system crash via TOCTOU race condition in vmwgfx driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143632
+  title: "kernel: kernel: Security restriction bypass via missing command body validation in vmwgfx"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143638
+  title: "kernel: kernel: Denial of service via use-after-free in vmwgfx driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143645
+  title: "kernel: kernel: Data corruption via race condition in AMD GPU driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143649
+  title: "kernel: kernel: Denial of Service via missing reference count during AMD KFD CRIU resume"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143725
+  title: "kernel: kernel: Denial of service via use-after-free in fsl_easrc audio driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143743
+  title: "kernel: kernel: Denial of Service via out-of-bounds write during network packet decapsulation"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143754
+  title: "kernel: kernel: Denial of Service via race condition in Broadcom Ethernet driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143757
+  title: "kernel: kernel: Denial of Service via transmit ring wraparound mismatch in bcm4908_enet driver"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-143774
+  title: "kernel: kernel: Use-after-free in s390 certificate store via premature reference count decrement"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
+- id: CVE-2026-145913
+  title: "kernel: kernel: Denial of service via repeated I/O cancellation in pNFS flexfiles layout"
+  severity: HIGH
+  status: fixed
+  reason: "linux-libc-dev in debian 13.8 - fixed in 6.12.121-1"
+  expires: 2026-12-31
 - id: CVE-2026-99679
   title: "kernel: kernel: xfs: Denial of Service via invalid pNFS LAYOUTCOMMIT range"
   severity: HIGH
@@ -967,6 +1165,60 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2026-143400
   title: "kernel: kernel: Privilege escalation via unchecked RX buffer length in virtio_net"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143467
+  title: "kernel: kernel: Memory corruption via out-of-bounds write in vhost subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143470
+  title: "kernel: kernel: Denial of Service via recursive connection expiration in IPVS"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143471
+  title: "kernel: kernel: Denial of service in IPVS via race condition during connection deletion"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143483
+  title: "kernel: kernel: Use-after-free via race condition in ALSA timer subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143506
+  title: "kernel: kernel: Use-after-free vulnerability via invalid SMB write response length"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143579
+  title: "kernel: kernel: Denial of Service via out-of-bounds read in IPv6 extension header handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143633
+  title: "kernel: kernel: Memory corruption via missing backup buffer size validation in vmwgfx driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143661
+  title: "kernel: kernel: Use-after-free vulnerability in DRM GPU scheduler via race condition during entity teardown"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143763
+  title: "kernel: kernel: Denial of Service via use-after-free in Bluetooth subsystem"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"

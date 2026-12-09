@@ -35,6 +35,18 @@ ignores:
   status: fixed
   reason: "zip in usr/local/bin/uv, usr/local/bin/uvx - fixed in 9.0.0"
   expires: 2026-12-31
+- id: CVE-2026-140118
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
+- id: CVE-2026-140119
+  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  severity: HIGH
+  status: fixed
+  reason: "tar in Node.js - fixed in 8.0.0"
+  expires: 2026-12-31
 - id: CVE-2026-140229
   title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
   severity: HIGH
@@ -42,7 +54,7 @@ ignores:
   reason: "tar in Node.js - fixed in 8.0.0"
   expires: 2026-12-31
 - id: CVE-2026-140230
-  title: "node-tar is a tar archive manipulation library for Node.js. Prior to 8 ..."
+  title: "tar: node-tar: Denial of Service via deeply nested symbolic link path"
   severity: HIGH
   status: fixed
   reason: "tar in Node.js - fixed in 8.0.0"
@@ -373,6 +385,60 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2026-143400
   title: "kernel: kernel: Privilege escalation via unchecked RX buffer length in virtio_net"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143467
+  title: "kernel: kernel: Memory corruption via out-of-bounds write in vhost subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143470
+  title: "kernel: kernel: Denial of Service via recursive connection expiration in IPVS"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143471
+  title: "kernel: kernel: Denial of service in IPVS via race condition during connection deletion"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143483
+  title: "kernel: kernel: Use-after-free via race condition in ALSA timer subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143506
+  title: "kernel: kernel: Use-after-free vulnerability via invalid SMB write response length"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143579
+  title: "kernel: kernel: Denial of Service via out-of-bounds read in IPv6 extension header handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143633
+  title: "kernel: kernel: Memory corruption via missing backup buffer size validation in vmwgfx driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143661
+  title: "kernel: kernel: Use-after-free vulnerability in DRM GPU scheduler via race condition during entity teardown"
+  severity: HIGH
+  status: affected
+  reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143763
+  title: "kernel: kernel: Denial of Service via use-after-free in Bluetooth subsystem"
   severity: HIGH
   status: affected
   reason: "linux-headers-6.12.121+deb13-amd64, linux-headers-6.12.121+deb13-common, linux-kbuild-6.12.121+deb13, linux-libc-dev in debian 13.8 - No fix reported"
