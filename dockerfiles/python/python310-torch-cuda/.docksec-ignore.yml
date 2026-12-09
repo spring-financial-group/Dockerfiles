@@ -113,6 +113,48 @@ ignores:
   status: affected
   reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-143136
+  title: "kernel: kernel: Denial of Service via use-after-free in Generic Receive Offload"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143137
+  title: "kernel: kernel: Denial of service or memory corruption via GRO remote checksum offload"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143201
+  title: "kernel: kernel: memory corruption via packet misparsing in Generic Receive Offload (GRO)"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143205
+  title: "kernel: kernel: Denial of Service via improper packet aggregation in GUE handling"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143234
+  title: "kernel: kernel: Denial of service via use-after-free in packet buffer handling"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143253
+  title: "kernel: kernel: memory corruption via improper IPv6 destination header processing"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143346
+  title: "kernel: kernel: stmmac: Denial of Service via improper RX state management"
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-63825
   title: "kernel: gcov: use atomic counter updates to fix concurrent access crashes"
   severity: CRITICAL
@@ -2027,6 +2069,390 @@ ignores:
   status: affected
   reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-142965
+  title: "kernel: kernel: Memory corruption via invalid device response in Edgeport USB serial driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-142967
+  title: "kernel: kernel: Denial of Service via race condition in USB serial driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143009
+  title: "kernel: kernel: Out-of-bounds write via race condition in virtual console driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143041
+  title: "kernel: kernel: Denial of Service via use-after-free in SMB client oplock break handler"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143047
+  title: "kernel: kernel: Out-of-bounds memory read in SMB client via invalid NTLMSSP signature"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143060
+  title: "kernel: kernel: ksmbd: Unauthorized file access via improper access control evaluation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143061
+  title: "kernel: kernel: Denial of Service via unbounded memory allocation in mac80211"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143062
+  title: "kernel: kernel: Denial of Service via unbounded IBSS station allocation in mac80211"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143066
+  title: "kernel: kernel: mac80211: Denial of Service via improper IBSS station limit checks"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143067
+  title: "kernel: kernel: Denial of Service via malformed radiotap frame in mac80211"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143082
+  title: "kernel: kernel: Denial of Service via improper handling of SCTP stream fragments"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143083
+  title: "kernel: kernel: Denial of Service via memory corruption in SCTP timeout handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143089
+  title: "kernel: kernel: Denial of Service via resource leak in Xen PVCalls driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143090
+  title: "kernel: Kernel: Denial of Service via improper error handling in Xen PVCalls backend"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143093
+  title: "kernel: kernel: Denial of Service via memory ordering race during LDT installation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143107
+  title: "kernel: kernel: Denial of Service via improper sysctl write length handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143108
+  title: "kernel: kernel: Denial of service via stack buffer overflow in ADFS filesystem driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143109
+  title: "kernel: kernel: Denial of Service via race condition in dcache unmount handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143112
+  title: "kernel: kernel: Denial of service via use-after-free in ESSIV crypto module"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143113
+  title: "kernel: kernel: Out-of-bounds write via malformed RSA CRT key parameters in CAAM driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143142
+  title: "kernel: kernel: Denial of Service via race condition in IPVS namespace teardown"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143147
+  title: "kernel: kernel: Memory corruption via IPv4 packet fragment accounting flaw"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143148
+  title: "kernel: kernel: Out-of-bounds memory access via crafted MPTCP Data ACK"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143149
+  title: "kernel: kernel: Denial of Service via unvalidated packet routing state in SRv6 Netfilter processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143150
+  title: "kernel: kernel: Denial of service via use-after-free in TCP Fast Open accept processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143152
+  title: "kernel: kernel: Denial of Service via use-after-free in TCP segment processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143158
+  title: "kernel: kernel: Denial of service via buffer headroom miscalculation in network bridge ND reply handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143159
+  title: "kernel: kernel: Denial of Service (DoS) via improper link group cleanup during SMC handshake abort"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143160
+  title: "kernel: kernel: Denial of service via race condition in SMC socket diagnostics"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143161
+  title: "kernel: kernel: Use-after-free in RDS atomic operations via improper page unpinning"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143165
+  title: "kernel: kernel: Denial of Service via out-of-bounds read in packet metadata comparison"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143173
+  title: "kernel: kernel: Denial of Service via race condition during asynchronous I/O cleanup"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143188
+  title: "kernel: kernel: Denial of Service via continuous stream of empty TLS records"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143197
+  title: "kernel: kernel: Denial of Service via unsupported link type assignment in TUN driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143198
+  title: "kernel: kernel: Denial of Service via improper receive buffer handling in ENA driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143202
+  title: "kernel: kernel: Denial of service via UDP cross-family route caching flaw"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143203
+  title: "kernel: kernel: Denial of service or arbitrary code execution via TCP socket use-after-free"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143210
+  title: "kernel: kernel: Use-after-free via improper socket memory accounting on zero-copy send errors"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143217
+  title: "kernel: kernel: Memory corruption in IPVLAN driver via shared packet header modification"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143219
+  title: "kernel: kernel: Denial of Service via use-after-free in socket destination handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143254
+  title: "kernel: kernel: Denial of Service via socket memory leak in CALIPSO"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143256
+  title: "kernel: kernel: Denial of service via race condition in mlx5e IPoIB driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143262
+  title: "kernel: kernel: Denial of service via use-after-free in IPv6 TCP socket migration"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143267
+  title: "kernel: kernel: Denial of Service via crafted fragmented VLAN packets in netfilter"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143270
+  title: "kernel: kernel: Denial of service via use-after-free during network bridge port deletion"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143272
+  title: "kernel: kernel: Denial of Service via race condition in IPv6 multicast routing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143273
+  title: "kernel: kernel: Denial of Service via race condition in Realtek 8139cp network driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143276
+  title: "kernel: kernel: Denial of service via use-after-free in IPv6 TCP socket handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143277
+  title: "kernel: kernel: Denial of Service via improper IPv4 uncached route tracking"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143284
+  title: "kernel: kernel: Denial of Service via unbounded connection processing in nvmet-tcp"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143285
+  title: "kernel: kernel: Denial of Service via deadlock in NVMe-RDMA connection handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143300
+  title: "kernel: kernel: Host denial of service via invalid event queue descriptor handling in vhost-scsi"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143302
+  title: "kernel: kernel: Out-of-bounds memory read in vhost-scsi via improper data length calculation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143309
+  title: "kernel: kernel: Denial of Service via use-after-free in Bluetooth advertising instance management"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143311
+  title: "kernel: kernel: Denial of Service via use-after-free in Bluetooth SMP"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143332
+  title: "kernel: kernel: Denial of Service via double free in vDPA netlink interface"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143344
+  title: "kernel: kernel: stmmac: Denial of Service via improper XDP multi-buffer frame handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143345
+  title: "kernel: kernel: Denial of Service in stmmac network driver via improper split frame handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143354
+  title: "kernel: kernel: Denial of Service via improper eBPF protocol handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143355
+  title: "kernel: kernel: memory corruption via improper control block handling in eBPF LWT"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143356
+  title: "kernel: kernel: Denial of service via improper MAC header handling in BPF"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143359
+  title: "kernel: kernel: Denial of Service via improper non-IPv6 packet handling in eBPF"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143382
+  title: "kernel: kernel: Out-of-bounds write via improper IPv4 header validation in SRv6"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-143399
+  title: "kernel: kernel: Denial of Service via malformed UDF Virtual Allocation Table"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
 - id: CVE-2026-23004
   title: "kernel: dst: fix races in rt6_uncached_list_del() and rt_del_uncached_list()"
   severity: HIGH
@@ -2059,6 +2485,12 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2026-23226
   title: "kernel: Linux kernel (ksmbd): Arbitrary code execution due to use-after-free"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-23231
+  title: "kernel: kernel: Privilege escalation or denial of service via use-after-free in nf_tables_addchain()"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
@@ -3793,6 +4225,12 @@ ignores:
   expires: 2026-12-31
 - id: CVE-2026-99284
   title: "kernel: kernel: privilege escalation via missing shared fragment flag in skb_zerocopy"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
+  expires: 2026-12-31
+- id: CVE-2026-99286
+  title: "kernel: kernel: xen-netback: Denial of Service via race condition during connection cleanup"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in ubuntu 22.04 - No fix reported"
