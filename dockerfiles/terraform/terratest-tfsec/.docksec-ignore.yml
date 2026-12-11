@@ -791,3 +791,9 @@ ignores:
   status: fix_deferred
   reason: "libperl5.40, perl, perl-base, perl-modules-5.40 in debian 13.8 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-116591
+  title: "github.com/klauspost/compress: vulnerability in compress library"
+  severity: HIGH
+  status: fixed
+  reason: "github.com/klauspost/compress in usr/local/bin/tfsec - dependency compiled into upstream tfsec (latest release), fixed in 1.20.2, awaiting upstream tfsec update"
+  expires: 2026-12-31
