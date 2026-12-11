@@ -617,3 +617,9 @@ ignores:
   status: fix_deferred
   reason: "libperl5.40, perl, perl-base, perl-modules-5.40 in debian 13.8 - No fix reported"
   expires: 2026-12-31
+- id: CVE-2026-128145
+  title: "Microsoft.Bcl.Cryptography: vulnerable version bundled in .NET SDK dotnet-user-jwts tool"
+  severity: HIGH
+  status: fixed
+  reason: "Microsoft.Bcl.Cryptography in usr/share/dotnet/sdk/10.0.405/DotnetTools/dotnet-user-jwts - bundled in the .NET SDK, fixed in 10.0.16, 11.0.1; removing the tool could break downstream users"
+  expires: 2026-12-31
