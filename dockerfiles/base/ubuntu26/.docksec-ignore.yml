@@ -1,1 +1,43 @@
-ignores: []
+ignores:
+- id: CVE-2026-136270
+  title: "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable"
+  severity: HIGH
+  status: fixed
+  reason: "libc-bin, libc-gconv-modules-extra, libc6 in ubuntu 26.04 - fixed in 2.43-2ubuntu2.8"
+  expires: 2027-03-31
+- id: CVE-2026-150246
+  title: "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
+  severity: HIGH
+  status: fixed
+  reason: "login.defs, passwd in ubuntu 26.04 - fixed in 1:4.17.4-2ubuntu3.2"
+  expires: 2027-03-31
+- id: CVE-2026-97044
+  title: "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion"
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/bin/pebble - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97048
+  title: "A maliciously-crafted Content-Type or Content-Disposition header could ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/bin/pebble - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97049
+  title: "A Content-Disposition header containing a small field and/or file name ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/bin/pebble - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97050
+  title: "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/bin/pebble - fixed in 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97053
+  title: "Under certain circumstances, an HTTPS proxy could observe the content  ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/bin/pebble - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31

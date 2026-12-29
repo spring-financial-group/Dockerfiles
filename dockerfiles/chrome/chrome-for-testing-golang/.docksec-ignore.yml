@@ -4,202 +4,286 @@ ignores:
   severity: CRITICAL
   status: affected
   reason: "libxml2 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78661
   title: "golang.org/x/net/html: golang.org/x/net/html: Denial of Service via crafted HTML input"
   severity: HIGH
   status: fixed
   reason: "golang.org/x/net in go/bin/gobuildcache - fixed in 0.62.0"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-97044
+  title: "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion"
+  severity: HIGH
+  status: fixed
+  reason: "golang.org/x/net, stdlib in go/bin/gobuildcache - fixed in 0.64.0, 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97048
+  title: "A maliciously-crafted Content-Type or Content-Disposition header could ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in go/bin/gobuildcache - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97049
+  title: "A Content-Disposition header containing a small field and/or file name ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in go/bin/gobuildcache - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97050
+  title: "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in go/bin/gobuildcache - fixed in 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97053
+  title: "Under certain circumstances, an HTTPS proxy could observe the content  ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in go/bin/gobuildcache - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
 - id: CVE-2025-69720
   title: "ncurses: ncurses: Buffer overflow vulnerability may lead to arbitrary code execution."
   severity: HIGH
   status: affected
   reason: "libncursesw6, libtinfo6, ncurses-base, ncurses-bin in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-109089
   title: "libXi: libXi: Arbitrary code execution via DEVICE_RESOLUTION heap-based buffer overflow"
   severity: HIGH
   status: affected
   reason: "libxi6 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-109090
   title: "libXi: libXi: Arbitrary code execution via oversized DEVICE_ENABLE reply"
   severity: HIGH
   status: affected
   reason: "libxi6 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-113351
   title: "expat: expat: Denial of Service via improper memory tracking in XML_ParserReset"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-115506
   title: "expat: expat: Denial of Service via delayed entity amplification detection"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-117610
   title: "expat: expat: Denial of Service via NULL pointer dereference in external entity parsing"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-118370
   title: "expat: expat: Denial of Service via integer overflow during XML attribute parsing"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119373
   title: "sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119374
   title: "sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119379
   title: "sqlite: sqlite: Arbitrary code execution via crafted session changesets"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-119586
+  title: "sqlite: sqlite: Arbitrary command execution via .recover command"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-12064
   title: "curl: curl: SSH host verification bypass when using schemeless URLs with SFTP/SCP"
   severity: HIGH
   status: affected
   reason: "curl, libcurl4t64 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-137717
+  title: "krb5: krb5: Denial of Service via KDC stack exhaustion"
+  severity: HIGH
+  status: affected
+  reason: "libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-137992
   title: "expat: expat: Denial of Service via duplicate XML attribute declarations"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-144713
+  title: "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+  severity: HIGH
+  status: affected
+  reason: "libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-144715
+  title: "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+  severity: HIGH
+  status: affected
+  reason: "libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146838
+  title: "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+  severity: HIGH
+  status: affected
+  reason: "libc-bin, libc6 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-149235
+  title: "nss: Race condition, use-after-free in the Libraries component in NSS"
+  severity: HIGH
+  status: affected
+  reason: "libnss3 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-154739
+  title: "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-154740
+  title: "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-16742
   title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
   severity: HIGH
   status: affected
   reason: "libpam-systemd, libsystemd-shared, libsystemd0, libudev1, systemd, systemd-sysv in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-34980
   title: "cups: OpenPrinting CUPS: Shared PostScript queue lets anonymous Print-Job requests reach `lp` code execution over the network"
   severity: HIGH
   status: affected
   reason: "libcups2t64 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-34990
   title: "cups: OpenPrinting CUPS: Privilege escalation via arbitrary file overwrite due to coerced authentication"
   severity: HIGH
   status: affected
   reason: "libcups2t64 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-52490
   title: "libtiff: libtiff: Arbitrary code execution via process_command_opts() function"
   severity: HIGH
   status: affected
   reason: "libtiff6 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-54369
   title: "acl: Symlink traversal privilege escalation via libacl functions"
   severity: HIGH
   status: affected
   reason: "libacl1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-55453
   title: "cups: cups: Arbitrary code execution via newline injection in printer status messages"
   severity: HIGH
   status: affected
   reason: "libcups2t64 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-74860
   title: "libxml2: double-free/UAF in libxml2 Python bindings"
   severity: HIGH
   status: affected
   reason: "libxml2 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-76642
   title: "util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78408
   title: "util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78409
   title: "util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78410
   title: "util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-8458
   title: "curl: libcurl: Unauthorized connection reuse due to a logical error"
   severity: HIGH
   status: affected
   reason: "curl, libcurl4t64 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-86138
   title: "libxml2: libxml2: Arbitrary code execution via heap-based buffer overflow"
   severity: HIGH
   status: affected
   reason: "libxml2 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-86140
   title: "libxml2: libxml2: Arbitrary code execution via stack-based buffer overflow in xmlSnprintfElements"
   severity: HIGH
   status: affected
   reason: "libxml2 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-86142
   title: "libxml2: libxml2: Heap-based buffer overflow in xmlXPtrEval due to xpointer length saturation"
   severity: HIGH
   status: affected
   reason: "libxml2 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-86143
   title: "libxml2: libxml2: Data integrity issues due to integer overflow in write callbacks"
   severity: HIGH
   status: affected
   reason: "libxml2 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-86144
   title: "libxml2: libxml2: Information disclosure, SSRF, or denial of service due to improper parseFlags propagation."
   severity: HIGH
   status: affected
   reason: "libxml2 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-88806
   title: "libX11: libX11: Heap-based buffer overflow via malicious X server"
   severity: HIGH
   status: affected
   reason: "libx11-6, libx11-data, libx11-xcb1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-88807
   title: "libXrender: libXrender: Code injection via heap overflow in RenderQueryPictFormats"
   severity: HIGH
   status: affected
   reason: "libxrender1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-91094
+  title: "dpkg: dpkg: Arbitrary file modification or deletion via symlink traversal in quilt packages"
+  severity: HIGH
+  status: affected
+  reason: "dpkg in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-9538
   title: "perl-Archive-Tar: perl-Archive-Tar: Denial of Service via crafted tar header with large entry size"
   severity: HIGH
   status: fix_deferred
   reason: "perl-base in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31

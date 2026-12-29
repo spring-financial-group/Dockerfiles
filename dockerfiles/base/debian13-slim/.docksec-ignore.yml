@@ -4,64 +4,94 @@ ignores:
   severity: HIGH
   status: affected
   reason: "libtinfo6, ncurses-base, ncurses-bin in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119373
   title: "sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119374
   title: "sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119379
   title: "sqlite: sqlite: Arbitrary code execution via crafted session changesets"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-119586
+  title: "sqlite: sqlite: Arbitrary command execution via .recover command"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146838
+  title: "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+  severity: HIGH
+  status: affected
+  reason: "libc-bin, libc6 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-154739
+  title: "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-154740
+  title: "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-16742
   title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
   severity: HIGH
   status: affected
   reason: "libsystemd0, libudev1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-54369
   title: "acl: Symlink traversal privilege escalation via libacl functions"
   severity: HIGH
   status: affected
   reason: "libacl1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-76642
   title: "util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78408
   title: "util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78409
   title: "util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78410
   title: "util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-91094
+  title: "dpkg: dpkg: Arbitrary file modification or deletion via symlink traversal in quilt packages"
+  severity: HIGH
+  status: affected
+  reason: "dpkg in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-9538
   title: "perl-Archive-Tar: perl-Archive-Tar: Denial of Service via crafted tar header with large entry size"
   severity: HIGH
   status: fix_deferred
   reason: "perl-base in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
