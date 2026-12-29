@@ -1,1 +1,25 @@
-ignores: []
+ignores:
+- id: CVE-2026-97044
+  title: "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion"
+  severity: HIGH
+  status: fixed
+  reason: "golang.org/x/net, stdlib in usr/local/bin/tflint - fixed in 0.64.0, 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97048
+  title: "A maliciously-crafted Content-Type or Content-Disposition header could ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/local/bin/tflint - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97049
+  title: "A Content-Disposition header containing a small field and/or file name ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/local/bin/tflint - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97053
+  title: "Under certain circumstances, an HTTPS proxy could observe the content  ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in usr/local/bin/tflint - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31

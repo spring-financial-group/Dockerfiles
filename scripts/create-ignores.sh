@@ -9,14 +9,14 @@
 #     The report is always regenerated, and image-ref (if given) is the local tag to build.
 #   --trivydb scans offline against the vulns DB from the pipeline's trivydb image, instead of downloading
 #     the latest DB, so results match what the pipeline sees.
-#   EXPIRES=YYYY-MM-DD to override the expiry date (default 2026-12-31)
+#   EXPIRES=YYYY-MM-DD to override the expiry date (default 2027-03-31)
 #   JOBS=N for the number of parallel scans with --all (default 4)
 #   PLATFORM=os/arch for the --build platform (default linux/amd64, matching the pipeline)
 #   TRIVYDB_IMAGE=ref for the --trivydb image (default jx3mqubebuild.azurecr.io/ghcr-io/jenkins-x/trivydb:latest)
 set -euox pipefail
 
 usage="usage: $0 [--build] [--trivydb] <image-dir> [image-ref] | [--build] [--trivydb] --all"
-expires="${EXPIRES:-2026-12-31}"
+expires="${EXPIRES:-2027-03-31}"
 platform="${PLATFORM:-linux/amd64}"
 trivydb_image="${TRIVYDB_IMAGE:-jx3mqubebuild.azurecr.io/ghcr-io/jenkins-x/trivydb:latest}"
 build=false

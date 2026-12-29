@@ -4,442 +4,982 @@ ignores:
   severity: CRITICAL
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-146371
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157469
+  title: "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+  severity: CRITICAL
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-60002
   title: "openssh: OpenSSH: Use-after-free vulnerability during host key re-exchange on the client side"
   severity: CRITICAL
   status: affected
   reason: "openssh-client in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-111943
-  title: "crypto/x509: golang: crypto/x509: Man-in-the-middle attacks via untrusted intermediate certificates"
-  severity: HIGH
-  status: fixed
-  reason: "stdlib in go/bin/golangci-lint - fixed in 1.26.10, 1.27.3"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78661
   title: "golang.org/x/net/html: golang.org/x/net/html: Denial of Service via crafted HTML input"
   severity: HIGH
   status: fixed
   reason: "golang.org/x/net in go/bin/gobuildcache - fixed in 0.62.0"
-  expires: 2026-12-31
-- id: CVE-2026-78667
-  title: "net/http: golang: golang: Denial of Service via crafted HTTP Range headers"
+  expires: 2027-03-31
+- id: CVE-2026-97044
+  title: "net/http: golang: golang: Denial of Service via unrestricted DNS label length in Unicode hostname conversion"
   severity: HIGH
   status: fixed
-  reason: "stdlib in go/bin/golangci-lint - fixed in 1.26.9, 1.27.2"
-  expires: 2026-12-31
-- id: CVE-2026-78669
-  title: "net/http: net/http/internal/http2: golang.org/x/net/http2: net/http: Denial of Service via excessive HTTP/2 SETTINGS frames"
+  reason: "golang.org/x/net, stdlib in go/bin/gobuildcache, go/bin/golangci-lint - fixed in 0.64.0, 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97048
+  title: "A maliciously-crafted Content-Type or Content-Disposition header could ..."
   severity: HIGH
   status: fixed
-  reason: "stdlib in go/bin/golangci-lint - fixed in 1.26.9, 1.27.2"
-  expires: 2026-12-31
-- id: CVE-2026-97031
-  title: "crypto/tls: golang: crypto/tls: Denial of Service via multiple ECH outer extension references"
+  reason: "stdlib in go/bin/gobuildcache, go/bin/golangci-lint - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97049
+  title: "A Content-Disposition header containing a small field and/or file name ..."
   severity: HIGH
   status: fixed
-  reason: "stdlib in go/bin/golangci-lint - fixed in 1.26.9, 1.27.2"
-  expires: 2026-12-31
+  reason: "stdlib in go/bin/gobuildcache, go/bin/golangci-lint - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97050
+  title: "When using the ReportErrorsWithLegacySemantics(true) option (always se ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in go/bin/gobuildcache, go/bin/golangci-lint - fixed in 1.27.5"
+  expires: 2027-03-31
+- id: CVE-2026-97053
+  title: "Under certain circumstances, an HTTPS proxy could observe the content  ..."
+  severity: HIGH
+  status: fixed
+  reason: "stdlib in go/bin/gobuildcache, go/bin/golangci-lint - fixed in 1.26.12, 1.27.5"
+  expires: 2027-03-31
 - id: CVE-2013-7445
   title: "kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2019-19449
   title: "kernel: mounting a crafted f2fs filesystem image can lead to slab-out-of-bounds read access in f2fs_build_segment_manager in fs/f2fs/segment.c"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2019-19814
   title: "kernel: out-of-bounds write in __remove_dirty_segment in fs/f2fs/segment.c"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2021-3847
   title: "kernel: low-privileged user privileges escalation"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2021-3864
   title: "kernel: descendant's dumpable setting with certain SUID binaries"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2024-21803
   title: "kernel: bluetooth: use-after-free vulnerability in af_bluetooth.c"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2024-58015
   title: "kernel: wifi: ath12k: Fix for out-of bound access error"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2025-69720
   title: "ncurses: ncurses: Buffer overflow vulnerability may lead to arbitrary code execution."
   severity: HIGH
   status: affected
   reason: "libncursesw6, libtinfo6, ncurses-base, ncurses-bin in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-0004
   title: "A transient execution vulnerability in some AMD processors may allow a ..."
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-105437
   title: "git: git: Heap corruption via integer overflow in merge size calculations"
   severity: HIGH
   status: affected
   reason: "git, git-man in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-106553
   title: "openssh: OpenSSH: Credential disclosure via failed GSSAPI authentication"
   severity: HIGH
   status: affected
   reason: "openssh-client in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-106555
   title: "openssh: OpenSSH: Information disclosure via GSSAPI authentication state persistence"
   severity: HIGH
   status: affected
   reason: "openssh-client in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-106583
   title: "openssh: openssh: Command injection via unvalidated command-line username"
   severity: HIGH
   status: affected
   reason: "openssh-client in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-111760
   title: "git: Git: Arbitrary code execution via unsafe submodule metadata during recursive clones"
   severity: HIGH
   status: affected
   reason: "git, git-man in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-113351
   title: "expat: expat: Denial of Service via improper memory tracking in XML_ParserReset"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-114466
   title: "git: git: Arbitrary file system access via fast-import features"
   severity: HIGH
   status: affected
   reason: "git, git-man in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-115506
   title: "expat: expat: Denial of Service via delayed entity amplification detection"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-117610
   title: "expat: expat: Denial of Service via NULL pointer dereference in external entity parsing"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-118370
   title: "expat: expat: Denial of Service via integer overflow during XML attribute parsing"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119373
   title: "sqlite: sqlite: Denial of service via heap-based buffer overflow in FTS5"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119374
   title: "sqlite: sqlite: Arbitrary code execution via corrupted FTS5 index"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-119379
   title: "sqlite: sqlite: Arbitrary code execution via crafted session changesets"
   severity: HIGH
   status: affected
   reason: "libsqlite3-0 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-119586
+  title: "sqlite: sqlite: Arbitrary command execution via .recover command"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-12064
   title: "curl: curl: SSH host verification bypass when using schemeless URLs with SFTP/SCP"
   severity: HIGH
   status: affected
   reason: "curl, libcurl3t64-gnutls, libcurl4t64 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-137717
+  title: "krb5: krb5: Denial of Service via KDC stack exhaustion"
+  severity: HIGH
+  status: affected
+  reason: "libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-137992
   title: "expat: expat: Denial of Service via duplicate XML attribute declarations"
   severity: HIGH
   status: affected
   reason: "libexpat1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-139082
   title: "kernel: kernel: Denial of Service via race condition in Bluetooth L2CAP"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-139120
   title: "kernel: kernel: arbitrary code execution via race condition in blk-mq queue initialization"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-139310
-  title: "In the Linux kernel, the following vulnerability has been resolved:  b ..."
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-139706
   title: "kernel: kernel: Denial of Service via integer underflow in rsassa_pkcs1_sign"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-139738
   title: "kernel: kernel: ath12k: Denial of Service via improper DMA unmapping"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-139795
   title: "kernel: kernel: mana: Denial of Service via unhandled throttled event notifications"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-142930
   title: "kernel: kernel: Use-after-free via stale pointer access in ath12k Wi-Fi driver"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143188
-  title: "kernel: kernel: Denial of Service via continuous stream of empty TLS records"
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143230
-  title: "kernel: kernel: Denial of Service via NULL pointer dereference in ice driver XDP handling"
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143240
-  title: "kernel: kernel: Denial of Service via unthrottled TCP receive queue processing"
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143286
-  title: "kernel: kernel: Authentication bypass in NVMe target via host key update failure"
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-143400
   title: "kernel: kernel: Privilege escalation via unchecked RX buffer length in virtio_net"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143467
-  title: "kernel: kernel: Memory corruption via out-of-bounds write in vhost subsystem"
+  expires: 2027-03-31
+- id: CVE-2026-144713
+  title: "krb5: krb5: Unauthorized access via improper auth_to_local principal matching"
+  severity: HIGH
+  status: affected
+  reason: "libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-144715
+  title: "krb5: Integer overflow and buffer overflow in kadmind via kadmin set-key requests"
+  severity: HIGH
+  status: affected
+  reason: "libgssapi-krb5-2, libk5crypto3, libkrb5-3, libkrb5support0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-145989
+  title: "kernel: kernel: Data loss via improper writeback error handling in SMB client"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143470
-  title: "kernel: kernel: Denial of Service via recursive connection expiration in IPVS"
+  expires: 2027-03-31
+- id: CVE-2026-146023
+  title: "kernel: kernel: Denial of Service via IPv6 route garbage collection lock contention"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143471
-  title: "kernel: kernel: Denial of service in IPVS via race condition during connection deletion"
+  expires: 2027-03-31
+- id: CVE-2026-146025
+  title: "kernel: kernel: Denial of Service via invalid locking context in iSCSI target timeout handling"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143483
-  title: "kernel: kernel: Use-after-free via race condition in ALSA timer subsystem"
+  expires: 2027-03-31
+- id: CVE-2026-146101
+  title: "kernel: kernel: netfilter: Denial of Service via unbounded conntrack master chain depth"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143506
-  title: "kernel: kernel: Use-after-free vulnerability via invalid SMB write response length"
+  expires: 2027-03-31
+- id: CVE-2026-146115
+  title: "kernel: kernel: Denial of Service via race condition in xfrm device state flush"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143579
-  title: "kernel: kernel: Denial of Service via out-of-bounds read in IPv6 extension header handling"
+  expires: 2027-03-31
+- id: CVE-2026-146151
+  title: "kernel: kernel: Denial of Service via use-after-free in XFRM state migration rollback"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143633
-  title: "kernel: kernel: Memory corruption via missing backup buffer size validation in vmwgfx driver"
+  expires: 2027-03-31
+- id: CVE-2026-146163
+  title: "kernel: kernel: Denial of Service via use-after-free in Multipath TCP subflow context"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143661
-  title: "kernel: kernel: Use-after-free vulnerability in DRM GPU scheduler via race condition during entity teardown"
+  expires: 2027-03-31
+- id: CVE-2026-146167
+  title: "kernel: kernel: Denial of Service via improper socket validation during timewait purge"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-143763
-  title: "kernel: kernel: Denial of Service via use-after-free in Bluetooth subsystem"
+  expires: 2027-03-31
+- id: CVE-2026-146212
+  title: "kernel: kernel: Denial of Service via oversized NVMe zone append commands"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-146214
+  title: "kernel: kernel: Denial of Service via missing hostport validation in NVMe-oFC target"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146253
+  title: "kernel: kernel: Cross-user network traffic interception via improper UDP socket reuse checks"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146267
+  title: "kernel: kernel: Denial of service via race condition in SMBDirect memory region invalidation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146271
+  title: "kernel: kernel: Information disclosure via cryptographic nonce reuse in encrypted SMB client"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146272
+  title: "kernel: kernel: Out-of-bounds write in CIFS/SMB client via malformed Security Identifiers"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146275
+  title: "kernel: kernel: Heap-based buffer overflow via SMB LZ77 compression on big-endian systems"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146288
+  title: "kernel: kernel: Denial of Service via uncounted MPTCP orphan sockets"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146289
+  title: "kernel: kernel: MPTCP: Denial of service via improper orphan socket cleanup during zero-window probing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146294
+  title: "kernel: kernel: Denial of Service via race condition in performance monitoring subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146295
+  title: "kernel: kernel: Out-of-bounds write via sample data reuse in perf subsystem"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146303
+  title: "kernel: kernel: Privilege escalation or denial of service via duplicate DMA mappings in FastRPC driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146325
+  title: "kernel: kernel: Denial of service via unbounded retry loop in NVMe reservation status processing"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146326
+  title: "kernel: kernel: Denial of Service via integer overflow in NVMe over TCP driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146330
+  title: "kernel: kernel: Denial of service via use-after-free in NVMe-FC disconnect handling"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146331
+  title: "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146336
+  title: "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146339
+  title: "kernel: kernel: Privilege escalation via race condition in Memory Stick block driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146340
+  title: "kernel: kernel: System instability via race condition in Memory Stick block driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146341
+  title: "kernel: kernel: Local privilege escalation via race condition in Intel IPU6 driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146342
+  title: "kernel: kernel: memory corruption via unvalidated format configuration in Intel IPU6 driver"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146343
+  title: "kernel: kernel: Use-after-free in videobuf2 subsystem during buffer allocation"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146366
+  title: "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146370
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146372
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146373
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146376
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146388
+  title: "kernel: tun: clear the socket file pointer on release to fix a struct file UAF"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146390
+  title: "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146394
+  title: "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-146838
+  title: "glibc: glibc: Arbitrary code execution via buffer overflow in character conversion routines"
+  severity: HIGH
+  status: affected
+  reason: "libc-bin, libc-dev-bin, libc6, libc6-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-154739
+  title: "sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-154740
+  title: "sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5"
+  severity: HIGH
+  status: affected
+  reason: "libsqlite3-0 in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-156717
+  title: "In the Linux kernel, the following vulnerability has been resolved:  6 ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-156739
+  title: "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-156755
+  title: "In the Linux kernel, the following vulnerability has been resolved:  u ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157363
+  title: "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157367
+  title: "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157382
+  title: "kernel: kernel: Memory corruption via improper DMA unmapping during AMD GPU memory migration"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157400
+  title: "In the Linux kernel, the following vulnerability has been resolved:  d ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157425
+  title: "kernel: scsi: target: iscsi: Queue login_work under sk_callback_lock"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157440
+  title: "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157441
+  title: "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157451
+  title: "kernel: kernel: Denial of service via use-after-free in ALSA system timer cleanup"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157452
+  title: "kernel: kernel: Denial of Service via race condition in ALSA sequencer"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157453
+  title: "kernel: kernel: Memory corruption in ALSA PCM subsystem via improper buffer cleanup"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157454
+  title: "kernel: kernel: Memory corruption via buffer reallocation during active memory mapping in ALSA"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157455
+  title: "kernel: kernel: Denial of service via improper buffer reallocation while memory-mapped in ALSA PCM"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157480
+  title: "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157481
+  title: "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157490
+  title: "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157494
+  title: "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157495
+  title: "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157503
+  title: "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157508
+  title: "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157513
+  title: "In the Linux kernel, the following vulnerability has been resolved:  e ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157527
+  title: "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157529
+  title: "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157530
+  title: "In the Linux kernel, the following vulnerability has been resolved:  a ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157541
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157545
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157551
+  title: "In the Linux kernel, the following vulnerability has been resolved:  s ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157552
+  title: "In the Linux kernel, the following vulnerability has been resolved:  v ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157561
+  title: "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157562
+  title: "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157566
+  title: "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157574
+  title: "In the Linux kernel, the following vulnerability has been resolved:  B ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157576
+  title: "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157585
+  title: "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157594
+  title: "In the Linux kernel, the following vulnerability has been resolved:  b ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157596
+  title: "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157597
+  title: "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157598
+  title: "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157599
+  title: "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157600
+  title: "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157603
+  title: "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157606
+  title: "In the Linux kernel, the following vulnerability has been resolved:  R ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157612
+  title: "In the Linux kernel, the following vulnerability has been resolved:  m ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157637
+  title: "kernel: kernel: Denial of Service via TCP socket state race condition"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157638
+  title: "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157639
+  title: "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157643
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157651
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157659
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157664
+  title: "In the Linux kernel, the following vulnerability has been resolved:  t ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157671
+  title: "In the Linux kernel, the following vulnerability has been resolved:  n ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157678
+  title: "In the Linux kernel, the following vulnerability has been resolved:  x ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157680
+  title: "In the Linux kernel, the following vulnerability has been resolved:  w ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157692
+  title: "In the Linux kernel, the following vulnerability has been resolved:  i ..."
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
+- id: CVE-2026-157697
+  title: "kernel: ovl: check ownership before changing system.* xattrs"
+  severity: HIGH
+  status: affected
+  reason: "linux-libc-dev in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-16742
   title: "systemd: systemd-homed: Local privilege escalation via missing home-record signature verification"
   severity: HIGH
   status: affected
   reason: "libsystemd0, libudev1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-23102
   title: "kernel: Linux kernel: Denial of Service due to incorrect SVE context restoration"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-24882
   title: "GnuPG: GnuPG: Stack-based buffer overflow in tpm2daemon allows arbitrary code execution"
   severity: HIGH
   status: affected
   reason: "dirmngr, gnupg, gnupg-l10n, gpg, gpg-agent, gpgconf, gpgsm in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-31568
   title: "kernel: s390/mm: Add missing secure storage access fixups for donated memory"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-46279
   title: "kernel: mm/alloc_tag: clear codetag for pages allocated before page_ext initialization"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-54369
   title: "acl: Symlink traversal privilege escalation via libacl functions"
   severity: HIGH
   status: affected
   reason: "libacl1 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-58471
   title: "wget: GNU Wget: Heap buffer overflow via server-supplied filename leads to memory corruption"
   severity: HIGH
   status: affected
   reason: "wget in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-58472
   title: "wget: GNU Wget: Arbitrary code execution or denial of service via crafted HTML attribute"
   severity: HIGH
   status: affected
   reason: "wget in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-59999
   title: "openssh: OpenSSH sshd: Security bypass due to incorrect handling of forwarding and tunneling options"
   severity: HIGH
   status: affected
   reason: "openssh-client in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-60000
   title: "openssh: OpenSSH: Denial of Service via excessive GSSAPI authentication attempts"
   severity: HIGH
   status: affected
   reason: "openssh-client in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-72042
   title: "kernel: ipmi: Fix user refcount underflow in event delivery"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-76642
   title: "util-linux: util-linux: failed external mount helper still runs privileged X-mount post-hooks"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78408
   title: "util-linux: util-linux: nsenter --join-cgroup leaks root cgroup migration authority"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78409
   title: "util-linux: util-linux: X-mount.subdir detached-tree resolution can escape via intermediate symlinks"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-78410
   title: "util-linux: util-linux: restricted bind mounts do not pin the source, allowing X-mount.owner/group/mode redirection"
   severity: HIGH
   status: affected
   reason: "bsdutils, libblkid1, liblastlog2-2, libmount1, libsmartcols1, libuuid1, login, mount, util-linux in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-8458
   title: "curl: libcurl: Unauthorized connection reuse due to a logical error"
   severity: HIGH
   status: affected
   reason: "curl, libcurl3t64-gnutls, libcurl4t64 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-89675
   title: "kernel: nfsd: fix UAF in async copy cancel and shutdown"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-90315
   title: "kernel: PCI/sysfs: Add lockdown checks to legacy I/O and memory handlers"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
+- id: CVE-2026-91094
+  title: "dpkg: dpkg: Arbitrary file modification or deletion via symlink traversal in quilt packages"
+  severity: HIGH
+  status: affected
+  reason: "dpkg in debian 13.8 - No fix reported"
+  expires: 2027-03-31
 - id: CVE-2026-98118
   title: "kernel: netfs: Fix readahead synchronisation issues by loading all folios upfront"
   severity: HIGH
   status: affected
   reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-98364
-  title: "kernel: xfrm: hold net_device reference under RCU in bundle creation"
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
-- id: CVE-2026-99906
-  title: "In the Linux kernel, the following vulnerability has been resolved:  K ..."
-  severity: HIGH
-  status: affected
-  reason: "linux-libc-dev in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31
 - id: CVE-2026-9538
   title: "perl-Archive-Tar: perl-Archive-Tar: Denial of Service via crafted tar header with large entry size"
   severity: HIGH
   status: fix_deferred
   reason: "libperl5.40, perl, perl-base, perl-modules-5.40 in debian 13.8 - No fix reported"
-  expires: 2026-12-31
+  expires: 2027-03-31

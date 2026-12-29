@@ -1,1 +1,7 @@
-ignores: []
+ignores:
+- id: CVE-2026-128145
+  title: "dotnet11.0: dotnet10.0: .NET Denial of Service Vulnerability"
+  severity: HIGH
+  status: fixed
+  reason: "Microsoft.Bcl.Cryptography in usr/share/dotnet/sdk/10.0.405/DotnetTools/dotnet-user-jwts/10.0.16-servicing.26569.110/tools/net10.0/any/dotnet-user-jwts.deps.json - fixed in 10.0.16, 11.0.1"
+  expires: 2027-03-31
